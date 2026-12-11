@@ -1,0 +1,161 @@
+scenario_id,destination,start_date,days,people,budget,hours,food,hotel,intercity,transport,interests,shopping,extras,nights
+train-0000,Chennai,2026-10-09,1,1,3500.0,7.0,300,800,400,public,"['culture', 'nature']",300.0,100,-1
+train-0001,Chennai,2026-10-09,2,1,3500.0,5.0,300,800,400,public,"['culture', 'heritage']",600.0,100,-1
+train-0002,Chennai,2026-10-09,3,1,10000.0,7.0,300,800,400,public,"['heritage', 'museum', 'culture']",300.0,100,-1
+train-0003,Chennai,2026-10-09,3,1,5000.0,7.0,300,800,400,public,"['culture', 'heritage']",0.0,100,-1
+train-0004,Chennai,2026-10-09,2,1,7000.0,7.0,300,800,400,public,"['culture', 'museum', 'nature']",600.0,100,-1
+train-0005,Chennai,2026-10-09,1,1,7000.0,7.0,300,800,400,public,"['culture', 'heritage', 'museum']",300.0,100,-1
+train-0006,Chennai,2026-10-09,2,1,10000.0,7.0,300,800,400,public,"['culture', 'heritage', 'nature']",600.0,100,-1
+train-0007,Chennai,2026-10-09,1,1,3500.0,7.0,300,800,400,public,['nature'],600.0,100,-1
+train-0008,Chennai,2026-10-09,1,1,3500.0,7.0,300,800,400,public,['heritage'],600.0,100,-1
+train-0009,Chennai,2026-10-09,2,1,10000.0,7.0,300,800,400,public,"['museum', 'heritage']",0.0,100,-1
+train-0010,Chennai,2026-10-09,2,1,5000.0,7.0,300,800,400,public,"['culture', 'museum']",300.0,100,-1
+train-0011,Chennai,2026-10-09,3,1,5000.0,7.0,300,800,400,public,['heritage'],0.0,100,-1
+train-0012,Chennai,2026-10-09,1,1,10000.0,3.0,300,800,400,public,"['heritage', 'nature', 'culture']",300.0,100,-1
+train-0013,Chennai,2026-10-09,1,1,10000.0,3.0,300,800,400,public,['nature'],300.0,100,-1
+train-0014,Chennai,2026-10-09,3,1,5000.0,3.0,300,800,400,public,"['museum', 'nature', 'heritage']",0.0,100,-1
+train-0015,Chennai,2026-10-09,1,1,5000.0,5.0,300,800,400,public,"['museum', 'culture']",0.0,100,-1
+train-0016,Chennai,2026-10-09,3,1,3500.0,3.0,300,800,400,public,"['nature', 'heritage', 'culture']",300.0,100,-1
+train-0017,Chennai,2026-10-09,2,1,3500.0,7.0,300,800,400,public,"['heritage', 'nature', 'museum']",0.0,100,-1
+train-0018,Chennai,2026-10-09,2,1,5000.0,3.0,300,800,400,public,"['nature', 'heritage', 'culture']",600.0,100,-1
+train-0019,Chennai,2026-10-09,2,1,10000.0,5.0,300,800,400,public,"['museum', 'nature']",600.0,100,-1
+train-0020,Chennai,2026-10-09,3,1,5000.0,7.0,300,800,400,public,"['museum', 'heritage', 'culture']",600.0,100,-1
+train-0021,Chennai,2026-10-09,3,1,3500.0,3.0,300,800,400,public,['culture'],600.0,100,-1
+train-0022,Chennai,2026-10-09,1,1,7000.0,3.0,300,800,400,public,"['nature', 'museum', 'culture']",300.0,100,-1
+train-0023,Chennai,2026-10-09,2,1,3500.0,5.0,300,800,400,public,['heritage'],300.0,100,-1
+train-0024,Chennai,2026-10-09,2,1,5000.0,5.0,300,800,400,public,"['museum', 'nature', 'heritage']",600.0,100,-1
+train-0025,Chennai,2026-10-09,1,1,5000.0,5.0,300,800,400,public,"['heritage', 'culture']",0.0,100,-1
+train-0026,Chennai,2026-10-09,3,1,3500.0,7.0,300,800,400,public,"['heritage', 'museum', 'nature']",300.0,100,-1
+train-0027,Chennai,2026-10-09,1,1,3500.0,3.0,300,800,400,public,"['heritage', 'museum']",300.0,100,-1
+train-0028,Chennai,2026-10-09,2,1,3500.0,3.0,300,800,400,public,"['heritage', 'museum']",0.0,100,-1
+train-0029,Chennai,2026-10-09,1,1,7000.0,3.0,300,800,400,public,"['heritage', 'nature']",0.0,100,-1
+train-0030,Chennai,2026-10-09,1,1,3500.0,3.0,300,800,400,public,"['museum', 'heritage', 'culture']",0.0,100,-1
+train-0031,Chennai,2026-10-09,1,1,3500.0,7.0,300,800,400,public,"['nature', 'museum', 'culture']",300.0,100,-1
+train-0032,Chennai,2026-10-09,3,1,3500.0,7.0,300,800,400,public,"['culture', 'nature', 'heritage']",600.0,100,-1
+train-0033,Chennai,2026-10-09,3,1,3500.0,5.0,300,800,400,public,"['culture', 'museum']",600.0,100,-1
+train-0034,Chennai,2026-10-09,3,1,10000.0,5.0,300,800,400,public,['museum'],0.0,100,-1
+train-0035,Chennai,2026-10-09,2,1,3500.0,3.0,300,800,400,public,['nature'],0.0,100,-1
+train-0036,Chennai,2026-10-09,1,1,5000.0,5.0,300,800,400,public,"['nature', 'culture']",0.0,100,-1
+train-0037,Chennai,2026-10-09,1,1,3500.0,7.0,300,800,400,public,['nature'],300.0,100,-1
+train-0038,Chennai,2026-10-09,3,1,7000.0,5.0,300,800,400,public,['museum'],0.0,100,-1
+train-0039,Chennai,2026-10-09,2,1,5000.0,7.0,300,800,400,public,"['culture', 'museum']",300.0,100,-1
+train-0040,Chennai,2026-10-09,2,1,5000.0,3.0,300,800,400,public,['heritage'],600.0,100,-1
+train-0041,Chennai,2026-10-09,2,1,5000.0,3.0,300,800,400,public,"['heritage', 'museum', 'nature']",300.0,100,-1
+train-0042,Chennai,2026-10-09,3,1,10000.0,3.0,300,800,400,public,"['culture', 'museum']",300.0,100,-1
+train-0043,Chennai,2026-10-09,1,1,5000.0,5.0,300,800,400,public,"['nature', 'culture', 'heritage']",300.0,100,-1
+train-0044,Chennai,2026-10-09,1,1,3500.0,7.0,300,800,400,public,['culture'],600.0,100,-1
+train-0045,Chennai,2026-10-09,3,1,7000.0,7.0,300,800,400,public,['museum'],300.0,100,-1
+train-0046,Chennai,2026-10-09,1,1,5000.0,7.0,300,800,400,public,['heritage'],300.0,100,-1
+train-0047,Chennai,2026-10-09,1,1,7000.0,7.0,300,800,400,public,['culture'],600.0,100,-1
+train-0048,Chennai,2026-10-09,2,1,10000.0,5.0,300,800,400,public,"['museum', 'culture']",300.0,100,-1
+train-0049,Chennai,2026-10-09,2,1,10000.0,7.0,300,800,400,public,"['culture', 'museum', 'heritage']",300.0,100,-1
+train-0050,Chennai,2026-10-09,2,1,5000.0,3.0,300,800,400,public,"['culture', 'museum', 'heritage']",600.0,100,-1
+train-0051,Chennai,2026-10-09,1,1,7000.0,3.0,300,800,400,public,['heritage'],300.0,100,-1
+train-0052,Chennai,2026-10-09,3,1,7000.0,3.0,300,800,400,public,"['museum', 'heritage']",600.0,100,-1
+train-0053,Chennai,2026-10-09,3,1,3500.0,7.0,300,800,400,public,['museum'],300.0,100,-1
+train-0054,Chennai,2026-10-09,2,1,3500.0,7.0,300,800,400,public,['culture'],600.0,100,-1
+train-0055,Chennai,2026-10-09,3,1,3500.0,7.0,300,800,400,public,['heritage'],300.0,100,-1
+train-0056,Chennai,2026-10-09,3,1,7000.0,7.0,300,800,400,public,['nature'],300.0,100,-1
+train-0057,Chennai,2026-10-09,1,1,5000.0,3.0,300,800,400,public,['museum'],600.0,100,-1
+train-0058,Chennai,2026-10-09,3,1,5000.0,5.0,300,800,400,public,"['culture', 'nature']",300.0,100,-1
+train-0059,Chennai,2026-10-09,3,1,3500.0,7.0,300,800,400,public,['nature'],0.0,100,-1
+train-0060,Chennai,2026-10-09,3,1,7000.0,7.0,300,800,400,public,"['culture', 'heritage', 'museum']",0.0,100,-1
+train-0061,Chennai,2026-10-09,3,1,7000.0,7.0,300,800,400,public,"['museum', 'heritage', 'nature']",300.0,100,-1
+train-0062,Chennai,2026-10-09,3,1,10000.0,3.0,300,800,400,public,['nature'],600.0,100,-1
+train-0063,Chennai,2026-10-09,2,1,10000.0,5.0,300,800,400,public,['nature'],600.0,100,-1
+train-0064,Chennai,2026-10-09,3,1,7000.0,7.0,300,800,400,public,['heritage'],300.0,100,-1
+train-0065,Chennai,2026-10-09,1,1,7000.0,7.0,300,800,400,public,['culture'],0.0,100,-1
+train-0066,Chennai,2026-10-09,1,1,10000.0,5.0,300,800,400,public,"['museum', 'nature']",600.0,100,-1
+train-0067,Chennai,2026-10-09,1,1,10000.0,3.0,300,800,400,public,"['culture', 'heritage', 'nature']",600.0,100,-1
+train-0068,Chennai,2026-10-09,1,1,5000.0,3.0,300,800,400,public,"['heritage', 'museum']",0.0,100,-1
+train-0069,Chennai,2026-10-09,1,1,5000.0,3.0,300,800,400,public,"['nature', 'heritage', 'museum']",600.0,100,-1
+train-0070,Chennai,2026-10-09,3,1,3500.0,3.0,300,800,400,public,['heritage'],300.0,100,-1
+train-0071,Chennai,2026-10-09,1,1,10000.0,7.0,300,800,400,public,"['culture', 'heritage']",300.0,100,-1
+train-0072,Chennai,2026-10-09,1,1,7000.0,5.0,300,800,400,public,"['museum', 'heritage']",300.0,100,-1
+train-0073,Chennai,2026-10-09,2,1,5000.0,7.0,300,800,400,public,['culture'],300.0,100,-1
+train-0074,Chennai,2026-10-09,2,1,10000.0,5.0,300,800,400,public,"['culture', 'museum']",600.0,100,-1
+train-0075,Chennai,2026-10-09,3,1,5000.0,7.0,300,800,400,public,"['culture', 'nature']",300.0,100,-1
+train-0076,Chennai,2026-10-09,2,1,3500.0,3.0,300,800,400,public,"['culture', 'heritage', 'museum']",600.0,100,-1
+train-0077,Chennai,2026-10-09,1,1,7000.0,5.0,300,800,400,public,['nature'],300.0,100,-1
+train-0078,Chennai,2026-10-09,3,1,7000.0,5.0,300,800,400,public,"['heritage', 'museum']",0.0,100,-1
+train-0079,Chennai,2026-10-09,3,1,7000.0,5.0,300,800,400,public,['nature'],600.0,100,-1
+train-0080,Chennai,2026-10-09,3,1,10000.0,3.0,300,800,400,public,"['culture', 'museum', 'heritage']",0.0,100,-1
+train-0081,Chennai,2026-10-09,1,1,3500.0,5.0,300,800,400,public,"['heritage', 'nature']",0.0,100,-1
+train-0082,Chennai,2026-10-09,2,1,7000.0,5.0,300,800,400,public,['nature'],600.0,100,-1
+train-0083,Chennai,2026-10-09,3,1,3500.0,3.0,300,800,400,public,"['nature', 'museum', 'heritage']",300.0,100,-1
+train-0084,Chennai,2026-10-09,3,1,5000.0,5.0,300,800,400,public,"['nature', 'culture', 'museum']",0.0,100,-1
+train-0085,Chennai,2026-10-09,3,1,10000.0,7.0,300,800,400,public,"['heritage', 'museum', 'nature']",300.0,100,-1
+train-0086,Chennai,2026-10-09,1,1,10000.0,7.0,300,800,400,public,['museum'],600.0,100,-1
+train-0087,Chennai,2026-10-09,1,1,10000.0,7.0,300,800,400,public,"['culture', 'heritage', 'museum']",600.0,100,-1
+train-0088,Chennai,2026-10-09,3,1,5000.0,7.0,300,800,400,public,['nature'],600.0,100,-1
+train-0089,Chennai,2026-10-09,3,1,7000.0,3.0,300,800,400,public,"['culture', 'museum', 'heritage']",600.0,100,-1
+train-0090,Chennai,2026-10-09,2,1,3500.0,5.0,300,800,400,public,['culture'],600.0,100,-1
+train-0091,Chennai,2026-10-09,2,1,5000.0,3.0,300,800,400,public,"['heritage', 'culture']",0.0,100,-1
+train-0092,Chennai,2026-10-09,3,1,3500.0,5.0,300,800,400,public,"['heritage', 'museum']",0.0,100,-1
+train-0093,Chennai,2026-10-09,3,1,3500.0,7.0,300,800,400,public,"['culture', 'heritage']",600.0,100,-1
+train-0094,Chennai,2026-10-09,2,1,7000.0,3.0,300,800,400,public,"['nature', 'heritage', 'museum']",0.0,100,-1
+train-0095,Chennai,2026-10-09,2,1,3500.0,3.0,300,800,400,public,['museum'],0.0,100,-1
+train-0096,Chennai,2026-10-09,2,1,5000.0,3.0,300,800,400,public,['culture'],0.0,100,-1
+train-0097,Chennai,2026-10-09,2,1,10000.0,7.0,300,800,400,public,['nature'],0.0,100,-1
+train-0098,Chennai,2026-10-09,3,1,7000.0,5.0,300,800,400,public,"['culture', 'nature']",600.0,100,-1
+train-0099,Chennai,2026-10-09,2,1,3500.0,3.0,300,800,400,public,['culture'],600.0,100,-1
+train-0100,Chennai,2026-10-09,1,1,10000.0,3.0,300,800,400,public,"['heritage', 'culture', 'museum']",600.0,100,-1
+train-0101,Chennai,2026-10-09,1,1,7000.0,7.0,300,800,400,public,['culture'],300.0,100,-1
+train-0102,Chennai,2026-10-09,1,1,5000.0,3.0,300,800,400,public,"['nature', 'culture', 'museum']",300.0,100,-1
+train-0103,Chennai,2026-10-09,3,1,10000.0,7.0,300,800,400,public,"['museum', 'nature']",600.0,100,-1
+train-0104,Chennai,2026-10-09,2,1,10000.0,5.0,300,800,400,public,"['museum', 'nature', 'heritage']",300.0,100,-1
+train-0105,Chennai,2026-10-09,1,1,7000.0,5.0,300,800,400,public,"['nature', 'culture']",600.0,100,-1
+train-0106,Chennai,2026-10-09,3,1,7000.0,5.0,300,800,400,public,['heritage'],300.0,100,-1
+train-0107,Chennai,2026-10-09,1,1,10000.0,7.0,300,800,400,public,['museum'],300.0,100,-1
+train-0108,Chennai,2026-10-09,3,1,3500.0,7.0,300,800,400,public,"['heritage', 'culture', 'nature']",300.0,100,-1
+train-0109,Chennai,2026-10-09,1,1,7000.0,7.0,300,800,400,public,['culture'],0.0,100,-1
+train-0110,Chennai,2026-10-09,2,1,5000.0,7.0,300,800,400,public,['nature'],600.0,100,-1
+train-0111,Chennai,2026-10-09,2,1,5000.0,7.0,300,800,400,public,"['culture', 'museum', 'heritage']",0.0,100,-1
+train-0112,Chennai,2026-10-09,1,1,10000.0,3.0,300,800,400,public,['museum'],300.0,100,-1
+train-0113,Chennai,2026-10-09,2,1,3500.0,7.0,300,800,400,public,"['culture', 'museum']",600.0,100,-1
+train-0114,Chennai,2026-10-09,3,1,7000.0,3.0,300,800,400,public,"['nature', 'culture']",600.0,100,-1
+train-0115,Chennai,2026-10-09,1,1,3500.0,7.0,300,800,400,public,['culture'],0.0,100,-1
+train-0116,Chennai,2026-10-09,1,1,5000.0,7.0,300,800,400,public,"['heritage', 'culture', 'museum']",600.0,100,-1
+train-0117,Chennai,2026-10-09,3,1,10000.0,5.0,300,800,400,public,['heritage'],600.0,100,-1
+train-0118,Chennai,2026-10-09,2,1,3500.0,3.0,300,800,400,public,"['heritage', 'nature']",0.0,100,-1
+train-0119,Chennai,2026-10-09,1,1,3500.0,7.0,300,800,400,public,['museum'],0.0,100,-1
+train-0120,Chennai,2026-10-09,2,1,5000.0,7.0,300,800,400,public,['nature'],300.0,100,-1
+train-0121,Chennai,2026-10-09,2,1,7000.0,5.0,300,800,400,public,"['nature', 'museum']",600.0,100,-1
+train-0122,Chennai,2026-10-09,2,1,3500.0,5.0,300,800,400,public,"['museum', 'heritage']",0.0,100,-1
+train-0123,Chennai,2026-10-09,2,1,5000.0,5.0,300,800,400,public,"['culture', 'heritage']",300.0,100,-1
+train-0124,Chennai,2026-10-09,2,1,10000.0,3.0,300,800,400,public,"['culture', 'heritage']",0.0,100,-1
+train-0125,Chennai,2026-10-09,1,1,10000.0,5.0,300,800,400,public,['culture'],300.0,100,-1
+train-0126,Chennai,2026-10-09,1,1,10000.0,3.0,300,800,400,public,"['nature', 'heritage', 'museum']",0.0,100,-1
+train-0127,Chennai,2026-10-09,3,1,7000.0,5.0,300,800,400,public,['heritage'],600.0,100,-1
+train-0128,Chennai,2026-10-09,1,1,5000.0,3.0,300,800,400,public,['nature'],0.0,100,-1
+train-0129,Chennai,2026-10-09,3,1,10000.0,3.0,300,800,400,public,"['museum', 'culture', 'nature']",600.0,100,-1
+train-0130,Chennai,2026-10-09,1,1,5000.0,7.0,300,800,400,public,['nature'],600.0,100,-1
+train-0131,Chennai,2026-10-09,3,1,3500.0,5.0,300,800,400,public,['culture'],300.0,100,-1
+train-0132,Chennai,2026-10-09,2,1,7000.0,7.0,300,800,400,public,"['heritage', 'culture', 'museum']",600.0,100,-1
+train-0133,Chennai,2026-10-09,2,1,7000.0,5.0,300,800,400,public,['culture'],600.0,100,-1
+train-0134,Chennai,2026-10-09,3,1,10000.0,5.0,300,800,400,public,['museum'],0.0,100,-1
+train-0135,Chennai,2026-10-09,1,1,5000.0,3.0,300,800,400,public,"['heritage', 'museum']",600.0,100,-1
+train-0136,Chennai,2026-10-09,2,1,10000.0,7.0,300,800,400,public,['culture'],600.0,100,-1
+train-0137,Chennai,2026-10-09,3,1,10000.0,3.0,300,800,400,public,['heritage'],0.0,100,-1
+train-0138,Chennai,2026-10-09,2,1,7000.0,5.0,300,800,400,public,['culture'],600.0,100,-1
+train-0139,Chennai,2026-10-09,3,1,5000.0,5.0,300,800,400,public,"['culture', 'nature']",0.0,100,-1
+train-0140,Chennai,2026-10-09,3,1,5000.0,3.0,300,800,400,public,['nature'],300.0,100,-1
+train-0141,Chennai,2026-10-09,3,1,10000.0,7.0,300,800,400,public,"['nature', 'culture', 'heritage']",0.0,100,-1
+train-0142,Chennai,2026-10-09,2,1,3500.0,7.0,300,800,400,public,"['museum', 'culture', 'nature']",0.0,100,-1
+train-0143,Chennai,2026-10-09,2,1,3500.0,5.0,300,800,400,public,['heritage'],600.0,100,-1
+train-0144,Chennai,2026-10-09,3,1,3500.0,3.0,300,800,400,public,['museum'],600.0,100,-1
+train-0145,Chennai,2026-10-09,3,1,10000.0,7.0,300,800,400,public,['museum'],600.0,100,-1
+train-0146,Chennai,2026-10-09,3,1,10000.0,5.0,300,800,400,public,['heritage'],300.0,100,-1
+train-0147,Chennai,2026-10-09,2,1,10000.0,7.0,300,800,400,public,"['heritage', 'museum']",300.0,100,-1
+train-0148,Chennai,2026-10-09,3,1,3500.0,3.0,300,800,400,public,"['heritage', 'museum']",0.0,100,-1
+train-0149,Chennai,2026-10-09,3,1,7000.0,7.0,300,800,400,public,"['museum', 'heritage', 'nature']",600.0,100,-1
+train-0150,Chennai,2026-10-09,3,1,7000.0,7.0,300,800,400,public,['heritage'],300.0,100,-1
+train-0151,Chennai,2026-10-09,2,1,3500.0,5.0,300,800,400,public,['heritage'],600.0,100,-1
+train-0152,Chennai,2026-10-09,3,1,10000.0,7.0,300,800,400,public,"['culture', 'museum', 'heritage']",300.0,100,-1
+train-0153,Chennai,2026-10-09,2,1,3500.0,3.0,300,800,400,public,"['museum', 'nature', 'heritage']",0.0,100,-1
+train-0154,Chennai,2026-10-09,3,1,3500.0,3.0,300,800,400,public,"['nature', 'culture']",300.0,100,-1
+train-0155,Chennai,2026-10-09,3,1,3500.0,3.0,300,800,400,public,"['nature', 'museum', 'heritage']",0.0,100,-1
+train-0156,Chennai,2026-10-09,3,1,3500.0,7.0,300,800,400,public,['heritage'],0.0,100,-1
+train-0157,Chennai,2026-10-09,2,1,5000.0,5.0,300,800,400,public,"['museum', 'nature']",300.0,100,-1
+train-0158,Chennai,2026-10-09,2,1,3500.0,5.0,300,800,400,public,"['culture', 'heritage']",0.0,100,-1
+train-0159,Chennai,2026-10-09,2,1,10000.0,5.0,300,800,400,public,['heritage'],600.0,100,-1

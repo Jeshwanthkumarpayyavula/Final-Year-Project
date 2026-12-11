@@ -1,0 +1,18 @@
+FIELDTRIP IEEE PAPER — FIGURE PLACEMENT
+The Word paper already contains all six figures. Use the standalone files if submitting figures separately or replacing images in a conference template.
+
+Fig. 1 | 01-system-architecture.png | III-A. After the estimate-first and budget-limited accounting paragraph. System diagram.
+Fig. 2 | 02-csv-learning.png | IV. After the CSV city-split and training paragraph. Saved CPU training and validation data. Validation selects episode 700.
+Fig. 3 | 03-chennai-policy-comparison.png | V-A. After Table I and its interpretation. Measured mean simulator reward over 60 held-out Chennai requests.
+Fig. 4 | 04-live-route.png | V-C. After the first application-output paragraph. Live Chrome capture of the Chennai–Mysuru sample map, including attribution.
+Fig. 5 | 05-live-weather.png | V-C. Directly after Fig. 4. Live Chrome capture of the Open-Meteo forecast for the same sample destination.
+Fig. 6 | 06-live-settlement.png | V-C. After the four-traveller expense demonstration paragraph. Live Chrome capture using demonstration payments.
+
+Tables: I = six-method Chennai benchmark. II = four-method CSV simulation.
+Keep captions below figures and above tables. Treat screenshots as functional demonstrations.
+
+Data provenance
+Fig. 2: outputs/india_experiment/training.csv.
+Fig. 3: outputs/optimization_benchmark/summary.csv.
+Figs. 4–6: Fieldtrip on localhost:5005, captured on December 3, 2026.
+The selected authors and affiliations come from the supplied Review 1 draft. Confirm the official author spelling, conference page limit and margins, and the original source and licence for the user-provided CSV and workbook before submission.

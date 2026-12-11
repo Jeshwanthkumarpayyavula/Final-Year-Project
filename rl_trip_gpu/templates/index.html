@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#172921">
+  <title>Fieldtrip — Plan your trip</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="{{ url_for('static',filename='style.css',v='atlas-3') }}">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">✳</span>fieldtrip<span class="brand-period">.</span></a>
+  <nav aria-label="Main navigation"><a href="#trip">Plan a trip</a><a href="#map-panel">Explore map</a><a id="itinerary-nav" href="#plan" hidden>Itinerary</a></nav>
+  <button id="sample-trip" type="button" class="secondary sample-button">Try a sample trip</button>
+</header>
+<main>
+  <section class="intro">
+    <div><h1>Plan your <em>next trip.</em></h1>
+    <p>Find places to visit, see your group costs, and map out each day.</p></div>
+    <p id="sample-status" class="hint" role="status"></p>
+  </section>
+  <div class="workspace">
+    <form id="trip" class="card planner">
+      <div class="sectionhead"><h2>Your trip</h2><button id="reset-form" class="text-button" type="button">Reset</button></div>
+      <div class="location-fields">
+        <label>Starting from<input name="origin" value="Chennai" required></label>
+        <label>Destination<input name="destination" value="Mysuru" required aria-describedby="destination-note"></label>
+      </div>
+      <p id="destination-note" class="hint">Search by city or state, or pick a place on the map.</p>
+      <div id="destination-directory" aria-live="polite"></div>
+      <label>Travel date<input name="start_date" id="date" type="date" required></label>
+      <div class="pair">
+        <label>Days<input name="days" type="number" value="2" min="1" max="14" required></label>
+        <label>Travellers<input name="people" type="number" value="2" min="1" max="20" required></label>
+      </div>
+      <div class="budget-controls">
+        <label><span>Group budget target <span class="hint">(optional)</span></span>
+          <span class="money-input"><span aria-hidden="true">₹</span><input name="budget_limit" type="number" min="1" step="0.01" placeholder="Estimate for me"></span></label>
+        <div class="presets" aria-label="Budget presets">
+          <button type="button" class="secondary small" data-budget="5000">₹5k</button>
+          <button type="button" class="secondary small" data-budget="8000">₹8k</button>
+          <button type="button" class="secondary small" data-budget="12000">₹12k</button>
+          <button type="button" class="secondary small" data-budget="20000">₹20k</button>
+        </div>
+      </div>
+      <fieldset class="interests"><legend>What interests you?</legend>
+        <div class="checks">
+          <label><input type="checkbox" name="interest" value="nature" checked>Nature</label>
+          <label><input type="checkbox" name="interest" value="heritage" checked>Heritage</label>
+          <label><input type="checkbox" name="interest" value="culture">Culture</label>
+          <label><input type="checkbox" name="interest" value="museum">Museums</label>
+        </div>
+        <label class="leisure-option"><input type="checkbox" name="include_leisure">Include amusement parks and major malls</label>
+      </fieldset>
+      <details class="advanced">
+        <summary>Transport, stay &amp; other costs</summary>
+        <label class="leisure-option"><input type="checkbox" name="own_car" aria-controls="own-car-cost">Use my own car for this trip</label>
+        <div id="standard-transport" class="pair">
+          <label>Intercity transport<select name="intercity_mode"><option value="train">Train</option><option value="bus">Bus</option><option value="flight">Flight</option><option value="car">Car</option></select></label>
+          <label>Local transport<select name="local_mode"><option value="public">Public transport</option><option value="cab">Cab</option><option value="walk">Walk</option></select></label>
+        </div>
+        <div id="own-car-cost" hidden>
+          <label>Whole-trip group fuel allowance (₹)<input name="fuel_total" type="number" min="0.01" step="0.01" disabled></label>
+          <p class="hint">Include fuel for the round trip and local driving. Add parking or tolls under taxes and extras.</p>
+        </div>
+        <div class="triple">
+          <label>Room / night (₹)<input name="hotel" type="number" value="1500" min="0" step="0.01" required></label>
+          <label>Rooms<input name="rooms" type="number" value="1" min="1" max="20" required></label>
+          <label>Nights<input name="nights" type="number" value="1" min="0" max="30" required></label>
+        </div>
+        <div class="triple">
+          <label>Food per day / person<input name="food" type="number" value="500" min="0" step="0.01" required></label>
+          <label>Group shopping (₹)<input name="shopping" type="number" value="500" min="0" step="0.01" required></label>
+          <label>Taxes &amp; extras (₹)<input name="extras" type="number" value="300" min="0" step="0.01" required></label>
+        </div>
+        <div class="pair">
+          <label>Sightseeing hours / day<input name="hours" type="number" value="7" min="1" max="12" step="0.5" required></label>
+          <label>Attraction data<select name="destination_mode"><option value="auto">Automatic</option><option value="live">Live lookup</option><option value="offline">Offline only</option></select></label>
+        </div>
+        <label>Profile nickname<input name="user" value="my-profile" required maxlength="80"></label>
+        <div class="checks vertical">
+          <label><input type="checkbox" name="hotel_discovery">Look up nearby hotels</label>
+          <label><input type="checkbox" name="save" checked>Save locally for trip feedback</label>
+        </div>
+        <button type="button" id="gps" class="secondary small">Use my location</button><p id="gpsstatus" class="hint"></p>
+      </details>
+      <input type="hidden" name="budget_mode" value="estimate">
+      <p id="excluded-summary" class="hint" hidden></p>
+      <button id="reset-exclusions" type="button" class="secondary small" hidden>Restore skipped stops</button>
+      <button class="primary" id="build">Build my itinerary</button>
+      <p id="formerror" role="alert" class="error"></p>
+    </form>
+    <div class="journey">
+      <section id="map-panel" class="card atlas">
+        <div class="atlas-header">
+          <div><h2 id="map-heading">Explore India</h2><p id="map-hint">Select a marker to try a destination.</p></div>
+          <div id="map-days" class="presets" aria-label="Show stops by day"></div>
+        </div>
+        <div id="trip-map" aria-label="Interactive map of destinations and trip stops"></div>
+        <p id="map-status" class="hint" role="status" hidden></p>
+      </section>
+      <section id="plan" class="card result" hidden tabindex="-1">
+        <div class="sectionhead"><h2 id="route"></h2><button id="download-report" class="secondary small" type="button">Download report</button></div>
+        <p id="trip-summary" class="trip-summary"></p>
+        <div class="metrics">
+          <div><small>Estimated trip cost</small><strong id="total"></strong></div>
+          <div><small>Per traveller</small><strong id="left"></strong></div>
+          <div><small>Scheduled stops</small><strong id="places"></strong></div>
+        </div>
+        <p id="feasible" class="hint"></p>
+        <div id="budget-match" class="budget-match" aria-live="polite" hidden></div>
+        <section id="weather-panel" class="weather-panel" aria-labelledby="weather-title">
+          <h3 id="weather-title">Weather for your dates</h3>
+          <div id="weather-content" aria-live="polite"></div>
+        </section>
+        <details class="budget-panel">
+          <summary>Cost breakdown &amp; budget tracker</summary>
+          <div id="breakdown"></div><p id="travel" class="hint"></p><p id="stay" class="hint"></p><div id="hotels"></div>
+          <label>Extra expense (₹)<input id="extra-spend" type="number" min="0" step="0.01" value="0"></label>
+          <dl id="budget-status" class="budget-figures" aria-live="polite"></dl>
+        </details>
+        <h3 class="itinerary-heading">Day-by-day itinerary</h3><div id="destination-photo"></div><div id="visits"></div>
+        <details><summary>Planning assumptions</summary><ul id="warnings"></ul></details>
+        <div class="actions"><button id="download" class="secondary small" type="button">Download JSON</button>
+          <button id="explain" class="secondary small" type="button">Explain this itinerary</button></div>
+        <p id="ai" class="hint" aria-live="polite"></p>
+        <section id="completion" class="completion" hidden>
+          <div><h3>Finished travelling?</h3><p>Mark this trip complete to split shared expenses and leave feedback.</p></div>
+          <button id="complete-trip" class="primary" type="button">Mark trip complete</button>
+        </section>
+        <section id="after-trip" class="after-trip" hidden tabindex="-1">
+          <h3>Trip complete</h3><p id="completed-route" class="hint"></p>
+          <div id="splitter">
+            <h4>Split shared expenses</h4>
+            <p class="hint">List everyone, including travellers who didn’t pay. Each shared expense is split equally.</p>
+            <label>Travellers (one name per line)<textarea id="splitnames" rows="3" placeholder="Enter traveller names"></textarea></label>
+            <div id="expense-rows"></div>
+            <div class="actions"><button type="button" id="add-expense" class="secondary">Add expense</button><button type="button" id="calculate-split" class="primary">Calculate split</button></div>
+            <p id="spliterror" class="error" role="alert"></p>
+            <div id="splitoutput" hidden aria-live="polite">
+              <h4 id="splittotal"></h4><p id="splitrounding" class="hint"></p>
+              <div class="tablewrap"><table><thead><tr><th>Person</th><th>Paid</th><th>Fair share</th><th>Difference</th></tr></thead><tbody id="splitpeople"></tbody></table></div>
+              <h4>Who pays whom</h4><ul id="settlements"></ul>
+              <div class="actions"><button type="button" id="download-split" class="secondary">Download expense summary</button><button type="button" id="use-split-total" class="secondary">Use total for feedback</button></div>
+              <p id="splitfeedback" class="hint"></p>
+            </div>
+          </div>
+          <details id="feedback-details"><summary>Leave trip feedback</summary>
+            <p class="hint">Use what the group actually spent. Feedback is available when the plan is saved locally.</p>
+            <div class="pair"><label>Actual group spend (₹)<input id="actual" type="number" min="0" step="0.01"></label>
+            <label>Overall rating<select id="rating"><option value="5">5 · Excellent</option><option value="4">4 · Good</option><option value="3" selected>3 · Average</option><option value="2">2 · Poor</option><option value="1">1 · Disappointing</option></select></label></div>
+            <div id="categoryratings" class="pair"></div>
+            <button id="feedback" type="button" class="secondary">Save feedback</button><p id="feedbackstatus" aria-live="polite"></p>
+          </details>
+        </section>
+      </section>
+      <details class="card guide"><summary>Browse destination guides</summary><label>Choose an area<select id="curated-guide"><option value="">Select a guide</option><option>Kerala</option><option>Ooty</option><option>Tirupati</option></select></label><div id="curated-list"></div></details>
+    </div>
+  </div>
+  <footer><span>Fieldtrip</span><p>Travel costs and route times are estimates. Confirm tickets, access, and accommodation before booking.</p><a href="https://www.openstreetmap.org/copyright">Map data</a></footer>
+</main>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="{{ url_for('static',filename='app.js',v='atlas-3') }}"></script>
+<script src="{{ url_for('static',filename='splitter.js',v='atlas-2') }}"></script>
+<script src="{{ url_for('static',filename='curated.js',v='atlas-2') }}"></script>
+<script src="{{ url_for('static',filename='destination-search.js',v='atlas-2') }}"></script>
+<script src="{{ url_for('static',filename='trip-details.js',v='atlas-3') }}"></script>
+<script src="{{ url_for('static',filename='atlas.js',v='atlas-2') }}"></script>
+</body>
+</html>

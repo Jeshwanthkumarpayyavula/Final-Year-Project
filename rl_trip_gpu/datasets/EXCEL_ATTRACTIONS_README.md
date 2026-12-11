@@ -1,0 +1,5 @@
+# India_Attractions.xlsx integration
+Imported from the user-supplied workbook without modifying it. Normalized data: excel_attractions.json, with original SHA256 and About-sheet notes.
+452 destination rows, 6761 destination-attraction mappings. Aliases and state searches follow the workbook Search index. Search is local and makes no external requests.
+The directory contains guide listings and regional excursions; it does not verify popularity, current access, prices or exact locations. All destination attraction names are displayed. Select up to 16 for the current fixed-size policy. Planning may omit selected places due to time limits or geocoding failures; those are not guaranteed bookings.
+Existing curated coordinates/cost provenance are reused for exact name matches. Otherwise named-place geocoding supplies approximate locations; matches over 100 km from the destination base are omitted. CSV fees are reused where names match; otherwise a clearly labelled INR 250 admission allowance and 90-minute duration are used. No new real prices or training claims are inferred from this workbook.

@@ -1,0 +1,75 @@
+{
+  "location": {
+    "name": "Chennai",
+    "lat": 13.0827,
+    "lon": 80.2707
+  },
+  "places": [
+    {
+      "id": "demo:Chennai:0",
+      "name": "Marina Beach",
+      "category": "nature",
+      "lat": 13.05,
+      "lon": 80.2824,
+      "fee": 0,
+      "duration": 90,
+      "source": "Illustrative offline dataset",
+      "opening_hours": "Unknown; verify before travel"
+    },
+    {
+      "id": "demo:Chennai:1",
+      "name": "Kapaleeshwarar Temple",
+      "category": "culture",
+      "lat": 13.0338,
+      "lon": 80.2699,
+      "fee": 0,
+      "duration": 60,
+      "source": "Illustrative offline dataset",
+      "opening_hours": "Unknown; verify before travel"
+    },
+    {
+      "id": "demo:Chennai:2",
+      "name": "Government Museum",
+      "category": "museum",
+      "lat": 13.071,
+      "lon": 80.2565,
+      "fee": 100,
+      "duration": 90,
+      "source": "Illustrative offline dataset",
+      "opening_hours": "Unknown; verify before travel"
+    },
+    {
+      "id": "demo:Chennai:3",
+      "name": "Fort St George",
+      "category": "heritage",
+      "lat": 13.0796,
+      "lon": 80.2875,
+      "fee": 100,
+      "duration": 60,
+      "source": "Illustrative offline dataset",
+      "opening_hours": "Unknown; verify before travel"
+    },
+    {
+      "id": "demo:Chennai:4",
+      "name": "Elliot\u2019s Beach",
+      "category": "nature",
+      "lat": 13.0002,
+      "lon": 80.2668,
+      "fee": 0,
+      "duration": 90,
+      "source": "Illustrative offline dataset",
+      "opening_hours": "Unknown; verify before travel"
+    },
+    {
+      "id": "demo:Chennai:5",
+      "name": "Guindy National Park",
+      "category": "nature",
+      "lat": 13.0067,
+      "lon": 80.2206,
+      "fee": 100,
+      "duration": 120,
+      "source": "Illustrative offline dataset",
+      "opening_hours": "Unknown; verify before travel"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+FIELDTRIP IEEE RESEARCH REVISION
+REVIEWER ASSESSMENT AND REPRODUCTION NOTES
+
+Reviewer assessment
+
+Novelty                     5/10
+Technical quality           7/10
+Writing                     8/10
+Experimental validation     5/10
+Reproducibility              7/10
+Overall                     6/10
+Recommendation              Major Revision
+
+The manuscript presents an implemented itinerary workflow and a useful negative result about PPO transfer. Masked PPO and greedy fallback are established ideas. The main contribution is the combination of application design, a matched simulator evaluation, and a measured comparison with feasible exact solutions on small problems. The evidence is suited to a prototype study. Claims of general superiority require independent geographic cases with real route and cost data.
+
+Revisions incorporated
+
+1. State two research questions, and use the attached Review 2 paper for the two-column format and figure placement. Keep the four author blocks from the earlier Fieldtrip draft.
+2. Compare fifteen recent primary studies and distinguish their experimental settings from the Fieldtrip benchmark. Number the bibliography in order of citation.
+3. Describe the actual simulator's feasibility rules, feature vector, PPO loss, and hybrid selection. Give three algorithm listings tied to the Python implementation.
+4. Add five heuristic baselines and three decision-score ablations on the same 60 Chennai test requests. Report paired case uncertainty, the gap to the exact reference, and the negative transfer result on the city-disjoint split.
+5. Keep the measured learning curve and report average reward, feasible plans, visits, distance, budget violations, and latency. The supplied example studies classification. Its accuracy, confusion matrix, ROC, and Grad-CAM figures address different research questions.
+6. Identify the route, weather, and settlement screens as application demonstrations. Preserve simulated coordinates, prices, and single training seeds as explicit limitations.
+
+Remaining review issues
+
+The exact reference is limited to six attractions and three days. The Chennai split can repeat discrete request configurations. The CSV split holds out city labels with simulated coordinates. Case bootstrap intervals condition on the existing checkpoints. Independent training seeds, larger cases, and measured on-trip prices and travel times would strengthen an external submission. Check the target conference page limit, template, and review anonymization rules. Confirm author order and spelling, and confirm the source and redistribution rights for the supplied CSV and workbook before distributing either dataset. The 2017 PPO paper is cited as a preprint. The two Open-Meteo entries cite provider documentation for the application outputs.
+
+Reproduce the benchmark
+
+Run the following from rl_trip_gpu with the existing Python environment. The additional evaluation checks all 60 saved greedy scores against present code before running its heuristics. It reuses saved exact, random, nearest, greedy, PPO, and hybrid rows from the same benchmark.
+
+    ..\.venv\Scripts\python.exe evaluate_paper_extension.py
+
+This creates outputs/paper_extension/cases.csv and summary.csv. To regenerate the underlying six-method benchmark from the saved original checkpoint, run evaluate_optimization.py first. Exact enumeration is slower than the other methods. Rerunning benchmarks replaces the corresponding saved CSVs and produces machine-dependent timings.
+
+Use the existing India_Dataset_Train_and_Trip_Planner.ipynb for the CSV demonstration in Colab. Faculty_IEEE_Demo.ipynb gives a smaller walkthrough. train.py and train_india.py regenerate trained checkpoints and their logs. These scripts write to the local models and outputs folders, so use a project copy for retraining when preserving the submitted results.
+
+Implementation for the three algorithm listings
+
+Algorithm 1    train.py, train_india.py, and torch_agents.py (PPO.update)
+Algorithm 2    environment.py (run_plan) and torch_agents.py (PPO.act, PPO.distribution)
+Algorithm 3    environment.py (hybrid_plan and the greedy branch of run_plan)
+Exact search   evaluate_optimization.py (exact)
+Ablations      evaluate_paper_extension.py (decision_terms, choose, plan)
+
+Data and figure provenance
+
+The 60-case benchmark uses datasets/test.json, datasets/pois.json, and models/ppo_best.pt. The 33-city test uses the recorded partition in outputs/india_experiment/metadata.json and the original and CSV-trained checkpoints. The training and evaluation scripts record simulator reward. Fig. 2 comes from outputs/india_experiment/training.csv. Fig. 3 uses outputs/paper_extension/summary.csv. Figs. 4–6 are captures of Fieldtrip on localhost on December 3, 2026. Figure_Placement in the companion archive lists every point of insertion.

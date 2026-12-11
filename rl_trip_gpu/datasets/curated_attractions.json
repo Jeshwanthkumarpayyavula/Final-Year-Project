@@ -1,0 +1,737 @@
+{
+  "Ooty": {
+    "source": "https://nilgiris.nic.in/tourism/tourist-places/",
+    "checked": "2026-12-02",
+    "places": [
+      {
+        "name": "Doddabetta Peak",
+        "area": "Ooty",
+        "lat": 11.4008,
+        "lon": 76.7358,
+        "category": "nature",
+        "duration": 60,
+        "fee": 50,
+        "price_status": "Planning allowance; current official tariff unverified",
+        "source": "https://nilgiris.nic.in/tourism/tourist-places/"
+      },
+      {
+        "name": "Government Botanical Garden",
+        "area": "Ooty",
+        "lat": 11.4189,
+        "lon": 76.7113,
+        "category": "nature",
+        "duration": 120,
+        "fee": 100,
+        "price_status": "Planning allowance; current official tariff unverified",
+        "source": "https://nilgiris.nic.in/tourism/tourist-places/"
+      },
+      {
+        "name": "Ooty Lake",
+        "area": "Ooty",
+        "lat": 11.4063,
+        "lon": 76.6897,
+        "category": "nature",
+        "duration": 90,
+        "fee": 50,
+        "price_status": "Planning allowance; current official tariff unverified",
+        "source": "https://nilgiris.nic.in/tourism/tourist-places/"
+      },
+      {
+        "name": "Nilgiri Mountain Railway (Toy Train)",
+        "area": "Coonoor",
+        "lat": 11.405,
+        "lon": 76.704,
+        "category": "heritage",
+        "duration": 240,
+        "fee": 500,
+        "price_status": "Planning allowance; current official tariff unverified",
+        "source": "https://nilgiris.nic.in/tourism/tourist-places/"
+      },
+      {
+        "name": "Government Rose Garden",
+        "area": "Ooty",
+        "lat": 11.4018,
+        "lon": 76.708,
+        "category": "nature",
+        "duration": 90,
+        "fee": 100,
+        "price_status": "Planning allowance; current official tariff unverified",
+        "source": "https://nilgiris.nic.in/tourism/tourist-places/"
+      },
+      {
+        "name": "Pykara Lake",
+        "area": "Pykara",
+        "lat": 11.472,
+        "lon": 76.598,
+        "category": "nature",
+        "duration": 120,
+        "fee": 100,
+        "price_status": "Planning allowance; current official tariff unverified",
+        "source": "https://nilgiris.nic.in/tourism/tourist-places/"
+      },
+      {
+        "name": "Pykara Waterfalls",
+        "area": "Pykara",
+        "lat": 11.482,
+        "lon": 76.603,
+        "category": "nature",
+        "duration": 90,
+        "fee": 100,
+        "price_status": "Planning allowance; current official tariff unverified",
+        "source": "https://nilgiris.nic.in/tourism/tourist-places/"
+      },
+      {
+        "name": "Avalanche Lake",
+        "area": "Avalanche",
+        "lat": 11.323,
+        "lon": 76.608,
+        "category": "nature",
+        "duration": 180,
+        "fee": 300,
+        "price_status": "Planning allowance; current official tariff unverified",
+        "source": "https://nilgiris.nic.in/tourism/tourist-places/"
+      },
+      {
+        "name": "Emerald Lake",
+        "area": "Avalanche",
+        "lat": 11.344,
+        "lon": 76.609,
+        "category": "nature",
+        "duration": 90,
+        "fee": 100,
+        "price_status": "Planning allowance; current official tariff unverified",
+        "source": "https://nilgiris.nic.in/tourism/tourist-places/"
+      },
+      {
+        "name": "Pine Forest",
+        "area": "Pykara",
+        "lat": 11.441,
+        "lon": 76.653,
+        "category": "nature",
+        "duration": 60,
+        "fee": 50,
+        "price_status": "Planning allowance; current official tariff unverified",
+        "source": "https://nilgiris.nic.in/tourism/tourist-places/"
+      },
+      {
+        "name": "Wenlock Downs (9th Mile)",
+        "area": "Pykara",
+        "lat": 11.46,
+        "lon": 76.635,
+        "category": "nature",
+        "duration": 90,
+        "fee": 50,
+        "price_status": "Planning allowance; current official tariff unverified",
+        "source": "https://nilgiris.nic.in/tourism/tourist-places/"
+      },
+      {
+        "name": "The Tea Factory & Museum",
+        "area": "Ooty",
+        "lat": 11.41,
+        "lon": 76.726,
+        "category": "museum",
+        "duration": 90,
+        "fee": 100,
+        "price_status": "Planning allowance; current official tariff unverified",
+        "source": "https://nilgiris.nic.in/tourism/tourist-places/"
+      },
+      {
+        "name": "Mudumalai National Park",
+        "area": "Mudumalai",
+        "lat": 11.582,
+        "lon": 76.534,
+        "category": "nature",
+        "duration": 240,
+        "fee": 500,
+        "price_status": "Planning allowance; current official tariff unverified",
+        "source": "https://nilgiris.nic.in/tourism/tourist-places/"
+      },
+      {
+        "name": "Sim’s Park",
+        "area": "Coonoor",
+        "lat": 11.357,
+        "lon": 76.799,
+        "category": "nature",
+        "duration": 90,
+        "fee": 100,
+        "price_status": "Planning allowance; current official tariff unverified",
+        "source": "https://nilgiris.nic.in/tourism/tourist-places/"
+      },
+      {
+        "name": "Dolphin’s Nose",
+        "area": "Coonoor",
+        "lat": 11.345,
+        "lon": 76.887,
+        "category": "nature",
+        "duration": 90,
+        "fee": 50,
+        "price_status": "Planning allowance; current official tariff unverified",
+        "source": "https://nilgiris.nic.in/tourism/tourist-places/"
+      },
+      {
+        "name": "Lamb’s Rock",
+        "area": "Coonoor",
+        "lat": 11.343,
+        "lon": 76.84,
+        "category": "nature",
+        "duration": 60,
+        "fee": 50,
+        "price_status": "Planning allowance; current official tariff unverified",
+        "source": "https://nilgiris.nic.in/tourism/tourist-places/"
+      }
+    ]
+  },
+  "Tirupati": {
+    "source": "https://tirupati.ap.gov.in/tourist-places/",
+    "checked": "2026-12-02",
+    "places": [
+      {
+        "name": "Sri Venkateswara Zoological Park",
+        "area": "Tirupati",
+        "lat": 13.646,
+        "lon": 79.359,
+        "category": "nature",
+        "duration": 180,
+        "fee": 50,
+        "price_status": "Official published adult entry: ₹50; checked 2026-12-02. Safari, vehicle and camera charges extra. Closed Tuesdays.",
+        "source": "https://svzoo.com/tickets/"
+      },
+      {
+        "name": "Regional Science Centre",
+        "area": "Tirupati",
+        "lat": 13.656,
+        "lon": 79.386,
+        "category": "museum",
+        "duration": 120,
+        "fee": 100,
+        "price_status": "Planning allowance; current official tariff unverified",
+        "source": "https://tirupati.ap.gov.in/tourist-places/"
+      },
+      {
+        "name": "Kapila Theertham",
+        "area": "Tirupati",
+        "lat": 13.65,
+        "lon": 79.421,
+        "category": "culture",
+        "duration": 90,
+        "fee": 50,
+        "price_status": "Planning allowance; current official tariff unverified",
+        "source": "https://tirupati.ap.gov.in/tourist-places/"
+      },
+      {
+        "name": "Tirumala Sri Venkateswara Temple",
+        "area": "Tirumala",
+        "lat": 13.683,
+        "lon": 79.347,
+        "category": "culture",
+        "duration": 360,
+        "fee": 300,
+        "price_status": "Planning allowance; current official tariff unverified",
+        "source": "https://tirupati.ap.gov.in/tourist-places/"
+      },
+      {
+        "name": "Srinivasa Mangapuram",
+        "area": "Tirupati",
+        "lat": 13.623,
+        "lon": 79.299,
+        "category": "culture",
+        "duration": 90,
+        "fee": 100,
+        "price_status": "Planning allowance; current official tariff unverified",
+        "source": "https://tirupati.ap.gov.in/tourist-places/"
+      },
+      {
+        "name": "Tiruchanoor Padmavathi Temple",
+        "area": "Tirupati",
+        "lat": 13.607,
+        "lon": 79.449,
+        "category": "culture",
+        "duration": 120,
+        "fee": 100,
+        "price_status": "Planning allowance; current official tariff unverified",
+        "source": "https://tirupati.ap.gov.in/tourist-places/"
+      },
+      {
+        "name": "Talakona Waterfall",
+        "area": "Tirupati",
+        "lat": 13.811556,
+        "lon": 79.215889,
+        "category": "nature",
+        "duration": 150,
+        "fee": 0,
+        "admission_known": false,
+        "map_pin": true,
+        "source": "https://tirupati.ap.gov.in/tourist-place/talakona-waterfall/",
+        "coordinate_source": "https://commons.wikimedia.org/wiki/File:Talakona-Waterfalls.jpg",
+        "price_status": "Admission unavailable"
+      }
+    ]
+  },
+  "Kerala": {
+    "source": "https://www.keralatourism.org/destination/",
+    "checked": "2026-12-02",
+    "regions": [
+      "Munnar",
+      "Alappuzha (Alleppey)",
+      "Wayanad",
+      "Fort Kochi",
+      "Thekkady (Periyar)",
+      "Varkala",
+      "Kumarakom",
+      "Kovalam",
+      "Vagamon",
+      "Athirappilly Waterfalls",
+      "Bekal Fort",
+      "Ponmudi",
+      "Thiruvananthapuram"
+    ],
+    "note": "Choose one destination area. These are spread across Kerala; a single local itinerary cannot cover them all."
+  },
+  "Munnar": {
+    "source": "https://www.keralatourism.org/faq/which-are-the-best-places-to-visit-in-munnar",
+    "checked": "2026-12-04",
+    "base": {"name": "Munnar", "lat": 10.0889, "lon": 77.0595},
+    "places": [
+      {
+        "name": "Eravikulam National Park",
+        "area": "Munnar",
+        "lat": 10.1371,
+        "lon": 77.0609,
+        "category": "nature",
+        "duration": 180,
+        "fee": 0,
+        "admission_known": false,
+        "map_pin": false,
+        "source": "https://eravikulamnationalpark.in/landing/index.php"
+      },
+      {
+        "name": "Tata Tea Museum",
+        "area": "Munnar",
+        "lat": 10.095544,
+        "lon": 77.050717,
+        "category": "museum",
+        "duration": 90,
+        "fee": 0,
+        "admission_known": false,
+        "open_min": 600,
+        "close_min": 1020,
+        "source": "https://www.keralatourism.org/munnar/tata-tea-museum.php"
+      },
+      {
+        "name": "Blossom Hydel Park",
+        "area": "Munnar",
+        "lat": 10.0677,
+        "lon": 77.0626,
+        "category": "nature",
+        "duration": 75,
+        "fee": 0,
+        "admission_known": false,
+        "map_pin": false,
+        "source": "https://www.keralatourism.org/images/ebooks/pdf/munnar_ebrochure.pdf"
+      },
+      {
+        "name": "Mattupetty Dam",
+        "area": "Munnar",
+        "lat": 10.1069,
+        "lon": 77.1238,
+        "category": "nature",
+        "duration": 75,
+        "fee": 0,
+        "admission_known": false,
+        "map_pin": false,
+        "source": "https://www.keralatourism.org/munnar/mattupetty-kerala.php"
+      },
+      {
+        "name": "Echo Point",
+        "area": "Munnar",
+        "lat": 10.1260,
+        "lon": 77.1608,
+        "category": "nature",
+        "duration": 45,
+        "fee": 0,
+        "admission_known": false,
+        "map_pin": false,
+        "source": "https://www.keralatourism.org/destination/echo-point-munnar/17/"
+      },
+      {
+        "name": "Kundala Dam and Lake",
+        "area": "Munnar",
+        "lat": 10.1448,
+        "lon": 77.2008,
+        "category": "nature",
+        "duration": 60,
+        "fee": 0,
+        "admission_known": false,
+        "map_pin": false,
+        "source": "https://www.keralatourism.org/destination/kundala-munnar/447/"
+      },
+      {
+        "name": "Top Station Viewpoint",
+        "area": "Munnar",
+        "lat": 10.1246,
+        "lon": 77.2594,
+        "category": "nature",
+        "duration": 60,
+        "fee": 0,
+        "admission_known": false,
+        "map_pin": false,
+        "source": "https://idukki.gov.in/tourist-packages/"
+      },
+      {
+        "name": "Attukad Waterfalls",
+        "area": "Munnar",
+        "lat": 10.0496,
+        "lon": 77.0544,
+        "category": "nature",
+        "duration": 60,
+        "fee": 0,
+        "admission_known": false,
+        "map_pin": false,
+        "source": "https://www.keralatourism.org/destination/attukad-waterfalls/122/"
+      },
+      {
+        "name": "Pothamedu Viewpoint",
+        "area": "Munnar",
+        "lat": 10.0606,
+        "lon": 77.0634,
+        "category": "nature",
+        "duration": 45,
+        "fee": 0,
+        "admission_known": false,
+        "map_pin": false,
+        "source": "https://www.keralatourism.org/destination/pothanmedu/627/"
+      },
+      {
+        "name": "Munnar Rose Garden",
+        "area": "Munnar",
+        "lat": 10.0860,
+        "lon": 77.0802,
+        "category": "nature",
+        "duration": 60,
+        "fee": 0,
+        "admission_known": false,
+        "map_pin": false,
+        "source": "https://www.keralatourism.org/responsible-tourism/packages/details/munnar-hills/24"
+      }
+    ]
+  },
+  "Alappuzha (Alleppey)": {
+    "source": "https://www.keralatourism.org/destination/",
+    "checked": "2026-12-02",
+    "places": [
+      {
+        "name": "Alappuzha Beach",
+        "area": "Alappuzha (Alleppey)",
+        "lat": 9.493,
+        "lon": 76.317,
+        "category": "nature",
+        "duration": 90,
+        "fee": 50,
+        "price_status": "Planning allowance; current official tariff unverified; activities extra",
+        "source": "https://www.keralatourism.org/destination/"
+      }
+    ]
+  },
+  "Wayanad": {
+    "source": "https://www.keralatourism.org/districts/wayanad/",
+    "checked": "2026-12-02",
+    "places": [
+      {
+        "name": "Edakkal Caves",
+        "area": "Wayanad",
+        "lat": 11.626,
+        "lon": 76.235,
+        "category": "heritage",
+        "duration": 180,
+        "fee": 100,
+        "price_status": "Planning allowance; current official tariff unverified; activities extra",
+        "source": "https://www.keralatourism.org/destination/"
+      },
+      {
+        "name": "Wayanad Heritage Museum",
+        "area": "Wayanad",
+        "lat": 11.619,
+        "lon": 76.211,
+        "category": "museum",
+        "duration": 75,
+        "fee": 100,
+        "price_status": "Planning allowance, not verified tariff; optional activities extra. Confirm access and closures.",
+        "source": "https://www.keralatourism.org/districts/wayanad/"
+      },
+      {
+        "name": "Karapuzha Dam",
+        "area": "Wayanad",
+        "lat": 11.617,
+        "lon": 76.169,
+        "category": "nature",
+        "duration": 90,
+        "fee": 100,
+        "price_status": "Planning allowance, not verified tariff; optional activities extra. Confirm access and closures.",
+        "source": "https://www.keralatourism.org/districts/wayanad/"
+      },
+      {
+        "name": "Pookode Lake",
+        "area": "Wayanad",
+        "lat": 11.542,
+        "lon": 76.028,
+        "category": "nature",
+        "duration": 90,
+        "fee": 100,
+        "price_status": "Planning allowance, not verified tariff; optional activities extra. Confirm access and closures.",
+        "source": "https://www.keralatourism.org/districts/wayanad/"
+      },
+      {
+        "name": "En Ooru Tribal Heritage Village",
+        "area": "Wayanad",
+        "lat": 11.535,
+        "lon": 76.024,
+        "category": "culture",
+        "duration": 120,
+        "fee": 150,
+        "price_status": "Planning allowance, not verified tariff; optional activities extra. Confirm access and closures.",
+        "source": "https://www.keralatourism.org/districts/wayanad/"
+      },
+      {
+        "name": "Lakkidi Viewpoint",
+        "area": "Wayanad",
+        "lat": 11.513,
+        "lon": 76.018,
+        "category": "nature",
+        "duration": 45,
+        "fee": 50,
+        "price_status": "Planning allowance, not verified tariff; optional activities extra. Confirm access and closures.",
+        "source": "https://www.keralatourism.org/districts/wayanad/"
+      },
+      {
+        "name": "Banasura Sagar Dam",
+        "area": "Wayanad",
+        "lat": 11.671,
+        "lon": 75.958,
+        "category": "nature",
+        "duration": 120,
+        "fee": 100,
+        "price_status": "Planning allowance, not verified tariff; optional activities extra. Confirm access and closures.",
+        "source": "https://www.keralatourism.org/districts/wayanad/"
+      },
+      {
+        "name": "Karlad Lake",
+        "area": "Wayanad",
+        "lat": 11.644,
+        "lon": 75.981,
+        "category": "nature",
+        "duration": 90,
+        "fee": 100,
+        "price_status": "Planning allowance, not verified tariff; optional activities extra. Confirm access and closures.",
+        "source": "https://www.keralatourism.org/districts/wayanad/"
+      },
+      {
+        "name": "Soochipara Waterfalls",
+        "area": "Wayanad",
+        "lat": 11.528,
+        "lon": 76.164,
+        "category": "nature",
+        "duration": 150,
+        "fee": 150,
+        "price_status": "Planning allowance, not verified tariff; optional activities extra. Confirm access and closures.",
+        "source": "https://www.keralatourism.org/districts/wayanad/"
+      },
+      {
+        "name": "Kanthanpara Waterfalls",
+        "area": "Wayanad",
+        "lat": 11.534,
+        "lon": 76.139,
+        "category": "nature",
+        "duration": 90,
+        "fee": 100,
+        "price_status": "Planning allowance, not verified tariff; optional activities extra. Confirm access and closures.",
+        "source": "https://www.keralatourism.org/districts/wayanad/"
+      },
+      {
+        "name": "Jain Temple, Sulthan Bathery",
+        "area": "Wayanad",
+        "lat": 11.664,
+        "lon": 76.258,
+        "category": "heritage",
+        "duration": 60,
+        "fee": 50,
+        "price_status": "Planning allowance, not verified tariff; optional activities extra. Confirm access and closures.",
+        "source": "https://www.keralatourism.org/districts/wayanad/"
+      }
+    ],
+    "base": {
+      "name": "Wayanad (Kalpetta base)",
+      "lat": 11.61,
+      "lon": 76.083
+    }
+  },
+  "Fort Kochi": {
+    "source": "https://www.keralatourism.org/destination/",
+    "checked": "2026-12-02",
+    "places": [
+      {
+        "name": "Fort Kochi waterfront and Chinese fishing nets",
+        "area": "Fort Kochi",
+        "lat": 9.969,
+        "lon": 76.242,
+        "category": "culture",
+        "duration": 120,
+        "fee": 50,
+        "price_status": "Planning allowance; current official tariff unverified; activities extra",
+        "source": "https://www.keralatourism.org/destination/"
+      }
+    ]
+  },
+  "Thekkady (Periyar)": {
+    "source": "https://www.keralatourism.org/destination/",
+    "checked": "2026-12-02",
+    "places": [
+      {
+        "name": "Periyar Tiger Reserve visitor area",
+        "area": "Thekkady (Periyar)",
+        "lat": 9.58,
+        "lon": 77.18,
+        "category": "nature",
+        "duration": 240,
+        "fee": 500,
+        "price_status": "Planning allowance; current official tariff unverified; activities extra",
+        "source": "https://www.keralatourism.org/destination/"
+      }
+    ]
+  },
+  "Varkala": {
+    "source": "https://www.keralatourism.org/destination/",
+    "checked": "2026-12-02",
+    "places": [
+      {
+        "name": "Varkala Cliff and Papanasam Beach",
+        "area": "Varkala",
+        "lat": 8.737,
+        "lon": 76.706,
+        "category": "nature",
+        "duration": 120,
+        "fee": 50,
+        "price_status": "Planning allowance; current official tariff unverified; activities extra",
+        "source": "https://www.keralatourism.org/destination/"
+      }
+    ]
+  },
+  "Kumarakom": {
+    "source": "https://www.keralatourism.org/destination/",
+    "checked": "2026-12-02",
+    "places": [
+      {
+        "name": "Kumarakom Bird Sanctuary",
+        "area": "Kumarakom",
+        "lat": 9.632,
+        "lon": 76.429,
+        "category": "nature",
+        "duration": 120,
+        "fee": 150,
+        "price_status": "Planning allowance; current official tariff unverified; activities extra",
+        "source": "https://www.keralatourism.org/destination/"
+      }
+    ]
+  },
+  "Kovalam": {
+    "source": "https://www.keralatourism.org/destination/",
+    "checked": "2026-12-02",
+    "places": [
+      {
+        "name": "Lighthouse Beach",
+        "area": "Kovalam",
+        "lat": 8.388,
+        "lon": 76.978,
+        "category": "nature",
+        "duration": 120,
+        "fee": 100,
+        "price_status": "Planning allowance; current official tariff unverified; activities extra",
+        "source": "https://www.keralatourism.org/destination/"
+      }
+    ]
+  },
+  "Vagamon": {
+    "source": "https://www.keralatourism.org/destination/",
+    "checked": "2026-12-02",
+    "places": [
+      {
+        "name": "Vagamon Meadows",
+        "area": "Vagamon",
+        "lat": 9.686,
+        "lon": 76.905,
+        "category": "nature",
+        "duration": 120,
+        "fee": 100,
+        "price_status": "Planning allowance; current official tariff unverified; activities extra",
+        "source": "https://www.keralatourism.org/destination/"
+      }
+    ]
+  },
+  "Athirappilly Waterfalls": {
+    "source": "https://www.keralatourism.org/destination/",
+    "checked": "2026-12-02",
+    "places": [
+      {
+        "name": "Athirappilly Waterfalls",
+        "area": "Athirappilly Waterfalls",
+        "lat": 10.285,
+        "lon": 76.569,
+        "category": "nature",
+        "duration": 180,
+        "fee": 100,
+        "price_status": "Planning allowance; current official tariff unverified; activities extra",
+        "source": "https://www.keralatourism.org/destination/"
+      }
+    ]
+  },
+  "Bekal Fort": {
+    "source": "https://www.keralatourism.org/destination/",
+    "checked": "2026-12-02",
+    "places": [
+      {
+        "name": "Bekal Fort",
+        "area": "Bekal Fort",
+        "lat": 12.393,
+        "lon": 75.034,
+        "category": "heritage",
+        "duration": 120,
+        "fee": 100,
+        "price_status": "Planning allowance; current official tariff unverified; activities extra",
+        "source": "https://www.keralatourism.org/destination/"
+      }
+    ]
+  },
+  "Ponmudi": {
+    "source": "https://www.keralatourism.org/destination/",
+    "checked": "2026-12-02",
+    "places": [
+      {
+        "name": "Ponmudi hill viewpoint",
+        "area": "Ponmudi",
+        "lat": 8.759,
+        "lon": 77.117,
+        "category": "nature",
+        "duration": 120,
+        "fee": 100,
+        "price_status": "Planning allowance; current official tariff unverified; activities extra",
+        "source": "https://www.keralatourism.org/destination/"
+      }
+    ]
+  },
+  "Thiruvananthapuram": {
+    "source": "https://www.keralatourism.org/destination/",
+    "checked": "2026-12-02",
+    "places": [
+      {
+        "name": "Napier Museum",
+        "area": "Thiruvananthapuram",
+        "lat": 8.509,
+        "lon": 76.955,
+        "category": "museum",
+        "duration": 120,
+        "fee": 100,
+        "price_status": "Planning allowance; current official tariff unverified; activities extra",
+        "source": "https://www.keralatourism.org/destination/"
+      }
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "device": "cpu",
+  "episodes": 1000,
+  "training_cases": 160,
+  "validation_cases": 40,
+  "test_cases": 60,
+  "seconds": 15.223034100024961,
+  "best_validation_reward": 4.778626182927641,
+  "status": "Synthetic experiment; not a field study"
+}

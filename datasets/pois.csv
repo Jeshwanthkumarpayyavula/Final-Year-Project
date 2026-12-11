@@ -1,0 +1,7 @@
+id,name,category,lat,lon,fee,duration,source,opening_hours
+demo:Chennai:0,Marina Beach,nature,13.05,80.2824,0,90,Illustrative offline dataset,Unknown; verify before travel
+demo:Chennai:1,Kapaleeshwarar Temple,culture,13.0338,80.2699,0,60,Illustrative offline dataset,Unknown; verify before travel
+demo:Chennai:2,Government Museum,museum,13.071,80.2565,100,90,Illustrative offline dataset,Unknown; verify before travel
+demo:Chennai:3,Fort St George,heritage,13.0796,80.2875,100,60,Illustrative offline dataset,Unknown; verify before travel
+demo:Chennai:4,Elliot’s Beach,nature,13.0002,80.2668,0,90,Illustrative offline dataset,Unknown; verify before travel
+demo:Chennai:5,Guindy National Park,nature,13.0067,80.2206,100,120,Illustrative offline dataset,Unknown; verify before travel

@@ -1,0 +1,28 @@
+FIELDTRIP IEEE RESEARCH REVISION
+FIGURE PLACEMENT
+
+Fig. 1  01-system-architecture.png
+III-A, after the discovery and group cost description.
+Fieldtrip workflow from candidate discovery and cost estimation to constrained scheduling and post-trip feedback.
+
+Fig. 2  02-csv-learning.png
+IV, after the dataset, training schedule, and hyperparameter tables.
+CSV experiment training and validation rewards. Validation selected episode 700.
+
+Fig. 3  03-chennai-optimality-gap.png
+V-A, after Table IV and the main Chennai comparison.
+Mean gap to the exact solution over 60 Chennai requests under the shared simulator reward.
+
+Fig. 4  04-live-route.png
+V-D, after the paragraph introducing the Chennai–Mysuru case.
+Fieldtrip route view from a Chennai–Mysuru planning request. Screenshot captured Dec. 3, 2026.
+
+Fig. 5  05-live-weather.png
+V-D, following Fig. 4.
+Open-Meteo forecast displayed for the same Mysuru itinerary. Screenshot captured Dec. 3, 2026.
+
+Fig. 6  06-live-settlement.png
+V-D, following the forecast and the description of the four-traveller settlement.
+Post-trip settlement screen for four travellers using demonstration payments.
+
+Figure captions go below the images. Table titles go above tables. All six figures are already embedded in the Word manuscript.

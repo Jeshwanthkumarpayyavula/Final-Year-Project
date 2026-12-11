@@ -1,0 +1,17 @@
+{
+  "fig01": "outputs/training.csv",
+  "fig02": "outputs/india_experiment/training.csv",
+  "fig03": [
+    "outputs/test_metrics.csv",
+    "outputs/india_experiment/metrics.csv"
+  ],
+  "fig04": [
+    "outputs/test_metrics.csv",
+    "outputs/india_experiment/metrics.csv"
+  ],
+  "fig05": [
+    "outputs/india_experiment/metadata.json",
+    "datasets/excel_attractions.json"
+  ],
+  "fig06": "outputs/india_experiment/predictions.csv"
+}

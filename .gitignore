@@ -1,0 +1,13 @@
+.venv*/
+.vscode/
+__pycache__/
+*.pyc
+*.log
+.env*
+!.env.example
+user_data/
+models/*.pt
+!models/ppo_best.pt
+!models/ppo_india_experimental.pt
+reported_trip_example.json
+~$*

@@ -1,0 +1,3662 @@
+[
+  {
+    "scenario_id": "train-0000",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 1,
+      "people": 1,
+      "budget": 3500.0,
+      "hours": 7.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "culture",
+        "nature"
+      ],
+      "shopping": 300.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0001",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 2,
+      "people": 1,
+      "budget": 3500.0,
+      "hours": 5.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "culture",
+        "heritage"
+      ],
+      "shopping": 600.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0002",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 3,
+      "people": 1,
+      "budget": 10000.0,
+      "hours": 7.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "heritage",
+        "museum",
+        "culture"
+      ],
+      "shopping": 300.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0003",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 3,
+      "people": 1,
+      "budget": 5000.0,
+      "hours": 7.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "culture",
+        "heritage"
+      ],
+      "shopping": 0.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0004",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 2,
+      "people": 1,
+      "budget": 7000.0,
+      "hours": 7.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "culture",
+        "museum",
+        "nature"
+      ],
+      "shopping": 600.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0005",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 1,
+      "people": 1,
+      "budget": 7000.0,
+      "hours": 7.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "culture",
+        "heritage",
+        "museum"
+      ],
+      "shopping": 300.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0006",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 2,
+      "people": 1,
+      "budget": 10000.0,
+      "hours": 7.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "culture",
+        "heritage",
+        "nature"
+      ],
+      "shopping": 600.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0007",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 1,
+      "people": 1,
+      "budget": 3500.0,
+      "hours": 7.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "nature"
+      ],
+      "shopping": 600.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0008",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 1,
+      "people": 1,
+      "budget": 3500.0,
+      "hours": 7.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "heritage"
+      ],
+      "shopping": 600.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0009",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 2,
+      "people": 1,
+      "budget": 10000.0,
+      "hours": 7.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "museum",
+        "heritage"
+      ],
+      "shopping": 0.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0010",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 2,
+      "people": 1,
+      "budget": 5000.0,
+      "hours": 7.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "culture",
+        "museum"
+      ],
+      "shopping": 300.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0011",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 3,
+      "people": 1,
+      "budget": 5000.0,
+      "hours": 7.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "heritage"
+      ],
+      "shopping": 0.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0012",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 1,
+      "people": 1,
+      "budget": 10000.0,
+      "hours": 3.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "heritage",
+        "nature",
+        "culture"
+      ],
+      "shopping": 300.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0013",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 1,
+      "people": 1,
+      "budget": 10000.0,
+      "hours": 3.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "nature"
+      ],
+      "shopping": 300.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0014",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 3,
+      "people": 1,
+      "budget": 5000.0,
+      "hours": 3.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "museum",
+        "nature",
+        "heritage"
+      ],
+      "shopping": 0.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0015",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 1,
+      "people": 1,
+      "budget": 5000.0,
+      "hours": 5.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "museum",
+        "culture"
+      ],
+      "shopping": 0.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0016",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 3,
+      "people": 1,
+      "budget": 3500.0,
+      "hours": 3.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "nature",
+        "heritage",
+        "culture"
+      ],
+      "shopping": 300.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0017",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 2,
+      "people": 1,
+      "budget": 3500.0,
+      "hours": 7.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "heritage",
+        "nature",
+        "museum"
+      ],
+      "shopping": 0.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0018",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 2,
+      "people": 1,
+      "budget": 5000.0,
+      "hours": 3.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "nature",
+        "heritage",
+        "culture"
+      ],
+      "shopping": 600.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0019",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 2,
+      "people": 1,
+      "budget": 10000.0,
+      "hours": 5.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "museum",
+        "nature"
+      ],
+      "shopping": 600.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0020",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 3,
+      "people": 1,
+      "budget": 5000.0,
+      "hours": 7.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "museum",
+        "heritage",
+        "culture"
+      ],
+      "shopping": 600.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0021",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 3,
+      "people": 1,
+      "budget": 3500.0,
+      "hours": 3.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "culture"
+      ],
+      "shopping": 600.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0022",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 1,
+      "people": 1,
+      "budget": 7000.0,
+      "hours": 3.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "nature",
+        "museum",
+        "culture"
+      ],
+      "shopping": 300.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0023",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 2,
+      "people": 1,
+      "budget": 3500.0,
+      "hours": 5.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "heritage"
+      ],
+      "shopping": 300.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0024",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 2,
+      "people": 1,
+      "budget": 5000.0,
+      "hours": 5.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "museum",
+        "nature",
+        "heritage"
+      ],
+      "shopping": 600.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0025",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 1,
+      "people": 1,
+      "budget": 5000.0,
+      "hours": 5.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "heritage",
+        "culture"
+      ],
+      "shopping": 0.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0026",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 3,
+      "people": 1,
+      "budget": 3500.0,
+      "hours": 7.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "heritage",
+        "museum",
+        "nature"
+      ],
+      "shopping": 300.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0027",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 1,
+      "people": 1,
+      "budget": 3500.0,
+      "hours": 3.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "heritage",
+        "museum"
+      ],
+      "shopping": 300.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0028",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 2,
+      "people": 1,
+      "budget": 3500.0,
+      "hours": 3.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "heritage",
+        "museum"
+      ],
+      "shopping": 0.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0029",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 1,
+      "people": 1,
+      "budget": 7000.0,
+      "hours": 3.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "heritage",
+        "nature"
+      ],
+      "shopping": 0.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0030",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 1,
+      "people": 1,
+      "budget": 3500.0,
+      "hours": 3.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "museum",
+        "heritage",
+        "culture"
+      ],
+      "shopping": 0.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0031",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 1,
+      "people": 1,
+      "budget": 3500.0,
+      "hours": 7.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "nature",
+        "museum",
+        "culture"
+      ],
+      "shopping": 300.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0032",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 3,
+      "people": 1,
+      "budget": 3500.0,
+      "hours": 7.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "culture",
+        "nature",
+        "heritage"
+      ],
+      "shopping": 600.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0033",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 3,
+      "people": 1,
+      "budget": 3500.0,
+      "hours": 5.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "culture",
+        "museum"
+      ],
+      "shopping": 600.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0034",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 3,
+      "people": 1,
+      "budget": 10000.0,
+      "hours": 5.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "museum"
+      ],
+      "shopping": 0.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0035",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 2,
+      "people": 1,
+      "budget": 3500.0,
+      "hours": 3.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "nature"
+      ],
+      "shopping": 0.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0036",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 1,
+      "people": 1,
+      "budget": 5000.0,
+      "hours": 5.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "nature",
+        "culture"
+      ],
+      "shopping": 0.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0037",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 1,
+      "people": 1,
+      "budget": 3500.0,
+      "hours": 7.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "nature"
+      ],
+      "shopping": 300.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0038",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 3,
+      "people": 1,
+      "budget": 7000.0,
+      "hours": 5.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "museum"
+      ],
+      "shopping": 0.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0039",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 2,
+      "people": 1,
+      "budget": 5000.0,
+      "hours": 7.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "culture",
+        "museum"
+      ],
+      "shopping": 300.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0040",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 2,
+      "people": 1,
+      "budget": 5000.0,
+      "hours": 3.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "heritage"
+      ],
+      "shopping": 600.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0041",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 2,
+      "people": 1,
+      "budget": 5000.0,
+      "hours": 3.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "heritage",
+        "museum",
+        "nature"
+      ],
+      "shopping": 300.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0042",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 3,
+      "people": 1,
+      "budget": 10000.0,
+      "hours": 3.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "culture",
+        "museum"
+      ],
+      "shopping": 300.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0043",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 1,
+      "people": 1,
+      "budget": 5000.0,
+      "hours": 5.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "nature",
+        "culture",
+        "heritage"
+      ],
+      "shopping": 300.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0044",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 1,
+      "people": 1,
+      "budget": 3500.0,
+      "hours": 7.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "culture"
+      ],
+      "shopping": 600.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0045",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 3,
+      "people": 1,
+      "budget": 7000.0,
+      "hours": 7.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "museum"
+      ],
+      "shopping": 300.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0046",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 1,
+      "people": 1,
+      "budget": 5000.0,
+      "hours": 7.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "heritage"
+      ],
+      "shopping": 300.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0047",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 1,
+      "people": 1,
+      "budget": 7000.0,
+      "hours": 7.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "culture"
+      ],
+      "shopping": 600.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0048",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 2,
+      "people": 1,
+      "budget": 10000.0,
+      "hours": 5.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "museum",
+        "culture"
+      ],
+      "shopping": 300.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0049",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 2,
+      "people": 1,
+      "budget": 10000.0,
+      "hours": 7.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "culture",
+        "museum",
+        "heritage"
+      ],
+      "shopping": 300.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0050",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 2,
+      "people": 1,
+      "budget": 5000.0,
+      "hours": 3.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "culture",
+        "museum",
+        "heritage"
+      ],
+      "shopping": 600.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0051",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 1,
+      "people": 1,
+      "budget": 7000.0,
+      "hours": 3.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "heritage"
+      ],
+      "shopping": 300.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0052",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 3,
+      "people": 1,
+      "budget": 7000.0,
+      "hours": 3.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "museum",
+        "heritage"
+      ],
+      "shopping": 600.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0053",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 3,
+      "people": 1,
+      "budget": 3500.0,
+      "hours": 7.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "museum"
+      ],
+      "shopping": 300.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0054",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 2,
+      "people": 1,
+      "budget": 3500.0,
+      "hours": 7.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "culture"
+      ],
+      "shopping": 600.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0055",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 3,
+      "people": 1,
+      "budget": 3500.0,
+      "hours": 7.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "heritage"
+      ],
+      "shopping": 300.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0056",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 3,
+      "people": 1,
+      "budget": 7000.0,
+      "hours": 7.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "nature"
+      ],
+      "shopping": 300.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0057",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 1,
+      "people": 1,
+      "budget": 5000.0,
+      "hours": 3.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "museum"
+      ],
+      "shopping": 600.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0058",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 3,
+      "people": 1,
+      "budget": 5000.0,
+      "hours": 5.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "culture",
+        "nature"
+      ],
+      "shopping": 300.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0059",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 3,
+      "people": 1,
+      "budget": 3500.0,
+      "hours": 7.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "nature"
+      ],
+      "shopping": 0.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0060",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 3,
+      "people": 1,
+      "budget": 7000.0,
+      "hours": 7.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "culture",
+        "heritage",
+        "museum"
+      ],
+      "shopping": 0.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0061",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 3,
+      "people": 1,
+      "budget": 7000.0,
+      "hours": 7.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "museum",
+        "heritage",
+        "nature"
+      ],
+      "shopping": 300.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0062",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 3,
+      "people": 1,
+      "budget": 10000.0,
+      "hours": 3.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "nature"
+      ],
+      "shopping": 600.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0063",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 2,
+      "people": 1,
+      "budget": 10000.0,
+      "hours": 5.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "nature"
+      ],
+      "shopping": 600.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0064",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 3,
+      "people": 1,
+      "budget": 7000.0,
+      "hours": 7.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "heritage"
+      ],
+      "shopping": 300.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0065",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 1,
+      "people": 1,
+      "budget": 7000.0,
+      "hours": 7.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "culture"
+      ],
+      "shopping": 0.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0066",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 1,
+      "people": 1,
+      "budget": 10000.0,
+      "hours": 5.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "museum",
+        "nature"
+      ],
+      "shopping": 600.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0067",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 1,
+      "people": 1,
+      "budget": 10000.0,
+      "hours": 3.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "culture",
+        "heritage",
+        "nature"
+      ],
+      "shopping": 600.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0068",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 1,
+      "people": 1,
+      "budget": 5000.0,
+      "hours": 3.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "heritage",
+        "museum"
+      ],
+      "shopping": 0.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0069",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 1,
+      "people": 1,
+      "budget": 5000.0,
+      "hours": 3.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "nature",
+        "heritage",
+        "museum"
+      ],
+      "shopping": 600.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0070",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 3,
+      "people": 1,
+      "budget": 3500.0,
+      "hours": 3.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "heritage"
+      ],
+      "shopping": 300.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0071",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 1,
+      "people": 1,
+      "budget": 10000.0,
+      "hours": 7.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "culture",
+        "heritage"
+      ],
+      "shopping": 300.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0072",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 1,
+      "people": 1,
+      "budget": 7000.0,
+      "hours": 5.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "museum",
+        "heritage"
+      ],
+      "shopping": 300.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0073",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 2,
+      "people": 1,
+      "budget": 5000.0,
+      "hours": 7.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "culture"
+      ],
+      "shopping": 300.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0074",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 2,
+      "people": 1,
+      "budget": 10000.0,
+      "hours": 5.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "culture",
+        "museum"
+      ],
+      "shopping": 600.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0075",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 3,
+      "people": 1,
+      "budget": 5000.0,
+      "hours": 7.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "culture",
+        "nature"
+      ],
+      "shopping": 300.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0076",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 2,
+      "people": 1,
+      "budget": 3500.0,
+      "hours": 3.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "culture",
+        "heritage",
+        "museum"
+      ],
+      "shopping": 600.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0077",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 1,
+      "people": 1,
+      "budget": 7000.0,
+      "hours": 5.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "nature"
+      ],
+      "shopping": 300.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0078",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 3,
+      "people": 1,
+      "budget": 7000.0,
+      "hours": 5.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "heritage",
+        "museum"
+      ],
+      "shopping": 0.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0079",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 3,
+      "people": 1,
+      "budget": 7000.0,
+      "hours": 5.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "nature"
+      ],
+      "shopping": 600.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0080",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 3,
+      "people": 1,
+      "budget": 10000.0,
+      "hours": 3.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "culture",
+        "museum",
+        "heritage"
+      ],
+      "shopping": 0.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0081",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 1,
+      "people": 1,
+      "budget": 3500.0,
+      "hours": 5.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "heritage",
+        "nature"
+      ],
+      "shopping": 0.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0082",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 2,
+      "people": 1,
+      "budget": 7000.0,
+      "hours": 5.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "nature"
+      ],
+      "shopping": 600.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0083",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 3,
+      "people": 1,
+      "budget": 3500.0,
+      "hours": 3.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "nature",
+        "museum",
+        "heritage"
+      ],
+      "shopping": 300.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0084",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 3,
+      "people": 1,
+      "budget": 5000.0,
+      "hours": 5.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "nature",
+        "culture",
+        "museum"
+      ],
+      "shopping": 0.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0085",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 3,
+      "people": 1,
+      "budget": 10000.0,
+      "hours": 7.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "heritage",
+        "museum",
+        "nature"
+      ],
+      "shopping": 300.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0086",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 1,
+      "people": 1,
+      "budget": 10000.0,
+      "hours": 7.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "museum"
+      ],
+      "shopping": 600.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0087",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 1,
+      "people": 1,
+      "budget": 10000.0,
+      "hours": 7.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "culture",
+        "heritage",
+        "museum"
+      ],
+      "shopping": 600.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0088",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 3,
+      "people": 1,
+      "budget": 5000.0,
+      "hours": 7.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "nature"
+      ],
+      "shopping": 600.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0089",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 3,
+      "people": 1,
+      "budget": 7000.0,
+      "hours": 3.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "culture",
+        "museum",
+        "heritage"
+      ],
+      "shopping": 600.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0090",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 2,
+      "people": 1,
+      "budget": 3500.0,
+      "hours": 5.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "culture"
+      ],
+      "shopping": 600.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0091",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 2,
+      "people": 1,
+      "budget": 5000.0,
+      "hours": 3.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "heritage",
+        "culture"
+      ],
+      "shopping": 0.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0092",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 3,
+      "people": 1,
+      "budget": 3500.0,
+      "hours": 5.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "heritage",
+        "museum"
+      ],
+      "shopping": 0.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0093",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 3,
+      "people": 1,
+      "budget": 3500.0,
+      "hours": 7.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "culture",
+        "heritage"
+      ],
+      "shopping": 600.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0094",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 2,
+      "people": 1,
+      "budget": 7000.0,
+      "hours": 3.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "nature",
+        "heritage",
+        "museum"
+      ],
+      "shopping": 0.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0095",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 2,
+      "people": 1,
+      "budget": 3500.0,
+      "hours": 3.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "museum"
+      ],
+      "shopping": 0.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0096",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 2,
+      "people": 1,
+      "budget": 5000.0,
+      "hours": 3.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "culture"
+      ],
+      "shopping": 0.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0097",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 2,
+      "people": 1,
+      "budget": 10000.0,
+      "hours": 7.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "nature"
+      ],
+      "shopping": 0.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0098",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 3,
+      "people": 1,
+      "budget": 7000.0,
+      "hours": 5.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "culture",
+        "nature"
+      ],
+      "shopping": 600.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0099",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 2,
+      "people": 1,
+      "budget": 3500.0,
+      "hours": 3.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "culture"
+      ],
+      "shopping": 600.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0100",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 1,
+      "people": 1,
+      "budget": 10000.0,
+      "hours": 3.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "heritage",
+        "culture",
+        "museum"
+      ],
+      "shopping": 600.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0101",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 1,
+      "people": 1,
+      "budget": 7000.0,
+      "hours": 7.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "culture"
+      ],
+      "shopping": 300.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0102",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 1,
+      "people": 1,
+      "budget": 5000.0,
+      "hours": 3.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "nature",
+        "culture",
+        "museum"
+      ],
+      "shopping": 300.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0103",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 3,
+      "people": 1,
+      "budget": 10000.0,
+      "hours": 7.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "museum",
+        "nature"
+      ],
+      "shopping": 600.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0104",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 2,
+      "people": 1,
+      "budget": 10000.0,
+      "hours": 5.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "museum",
+        "nature",
+        "heritage"
+      ],
+      "shopping": 300.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0105",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 1,
+      "people": 1,
+      "budget": 7000.0,
+      "hours": 5.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "nature",
+        "culture"
+      ],
+      "shopping": 600.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0106",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 3,
+      "people": 1,
+      "budget": 7000.0,
+      "hours": 5.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "heritage"
+      ],
+      "shopping": 300.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0107",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 1,
+      "people": 1,
+      "budget": 10000.0,
+      "hours": 7.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "museum"
+      ],
+      "shopping": 300.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0108",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 3,
+      "people": 1,
+      "budget": 3500.0,
+      "hours": 7.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "heritage",
+        "culture",
+        "nature"
+      ],
+      "shopping": 300.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0109",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 1,
+      "people": 1,
+      "budget": 7000.0,
+      "hours": 7.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "culture"
+      ],
+      "shopping": 0.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0110",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 2,
+      "people": 1,
+      "budget": 5000.0,
+      "hours": 7.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "nature"
+      ],
+      "shopping": 600.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0111",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 2,
+      "people": 1,
+      "budget": 5000.0,
+      "hours": 7.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "culture",
+        "museum",
+        "heritage"
+      ],
+      "shopping": 0.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0112",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 1,
+      "people": 1,
+      "budget": 10000.0,
+      "hours": 3.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "museum"
+      ],
+      "shopping": 300.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0113",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 2,
+      "people": 1,
+      "budget": 3500.0,
+      "hours": 7.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "culture",
+        "museum"
+      ],
+      "shopping": 600.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0114",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 3,
+      "people": 1,
+      "budget": 7000.0,
+      "hours": 3.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "nature",
+        "culture"
+      ],
+      "shopping": 600.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0115",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 1,
+      "people": 1,
+      "budget": 3500.0,
+      "hours": 7.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "culture"
+      ],
+      "shopping": 0.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0116",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 1,
+      "people": 1,
+      "budget": 5000.0,
+      "hours": 7.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "heritage",
+        "culture",
+        "museum"
+      ],
+      "shopping": 600.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0117",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 3,
+      "people": 1,
+      "budget": 10000.0,
+      "hours": 5.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "heritage"
+      ],
+      "shopping": 600.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0118",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 2,
+      "people": 1,
+      "budget": 3500.0,
+      "hours": 3.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "heritage",
+        "nature"
+      ],
+      "shopping": 0.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0119",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 1,
+      "people": 1,
+      "budget": 3500.0,
+      "hours": 7.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "museum"
+      ],
+      "shopping": 0.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0120",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 2,
+      "people": 1,
+      "budget": 5000.0,
+      "hours": 7.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "nature"
+      ],
+      "shopping": 300.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0121",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 2,
+      "people": 1,
+      "budget": 7000.0,
+      "hours": 5.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "nature",
+        "museum"
+      ],
+      "shopping": 600.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0122",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 2,
+      "people": 1,
+      "budget": 3500.0,
+      "hours": 5.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "museum",
+        "heritage"
+      ],
+      "shopping": 0.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0123",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 2,
+      "people": 1,
+      "budget": 5000.0,
+      "hours": 5.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "culture",
+        "heritage"
+      ],
+      "shopping": 300.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0124",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 2,
+      "people": 1,
+      "budget": 10000.0,
+      "hours": 3.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "culture",
+        "heritage"
+      ],
+      "shopping": 0.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0125",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 1,
+      "people": 1,
+      "budget": 10000.0,
+      "hours": 5.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "culture"
+      ],
+      "shopping": 300.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0126",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 1,
+      "people": 1,
+      "budget": 10000.0,
+      "hours": 3.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "nature",
+        "heritage",
+        "museum"
+      ],
+      "shopping": 0.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0127",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 3,
+      "people": 1,
+      "budget": 7000.0,
+      "hours": 5.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "heritage"
+      ],
+      "shopping": 600.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0128",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 1,
+      "people": 1,
+      "budget": 5000.0,
+      "hours": 3.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "nature"
+      ],
+      "shopping": 0.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0129",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 3,
+      "people": 1,
+      "budget": 10000.0,
+      "hours": 3.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "museum",
+        "culture",
+        "nature"
+      ],
+      "shopping": 600.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0130",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 1,
+      "people": 1,
+      "budget": 5000.0,
+      "hours": 7.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "nature"
+      ],
+      "shopping": 600.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0131",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 3,
+      "people": 1,
+      "budget": 3500.0,
+      "hours": 5.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "culture"
+      ],
+      "shopping": 300.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0132",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 2,
+      "people": 1,
+      "budget": 7000.0,
+      "hours": 7.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "heritage",
+        "culture",
+        "museum"
+      ],
+      "shopping": 600.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0133",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 2,
+      "people": 1,
+      "budget": 7000.0,
+      "hours": 5.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "culture"
+      ],
+      "shopping": 600.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0134",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 3,
+      "people": 1,
+      "budget": 10000.0,
+      "hours": 5.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "museum"
+      ],
+      "shopping": 0.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0135",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 1,
+      "people": 1,
+      "budget": 5000.0,
+      "hours": 3.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "heritage",
+        "museum"
+      ],
+      "shopping": 600.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0136",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 2,
+      "people": 1,
+      "budget": 10000.0,
+      "hours": 7.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "culture"
+      ],
+      "shopping": 600.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0137",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 3,
+      "people": 1,
+      "budget": 10000.0,
+      "hours": 3.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "heritage"
+      ],
+      "shopping": 0.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0138",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 2,
+      "people": 1,
+      "budget": 7000.0,
+      "hours": 5.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "culture"
+      ],
+      "shopping": 600.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0139",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 3,
+      "people": 1,
+      "budget": 5000.0,
+      "hours": 5.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "culture",
+        "nature"
+      ],
+      "shopping": 0.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0140",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 3,
+      "people": 1,
+      "budget": 5000.0,
+      "hours": 3.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "nature"
+      ],
+      "shopping": 300.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0141",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 3,
+      "people": 1,
+      "budget": 10000.0,
+      "hours": 7.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "nature",
+        "culture",
+        "heritage"
+      ],
+      "shopping": 0.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0142",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 2,
+      "people": 1,
+      "budget": 3500.0,
+      "hours": 7.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "museum",
+        "culture",
+        "nature"
+      ],
+      "shopping": 0.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0143",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 2,
+      "people": 1,
+      "budget": 3500.0,
+      "hours": 5.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "heritage"
+      ],
+      "shopping": 600.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0144",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 3,
+      "people": 1,
+      "budget": 3500.0,
+      "hours": 3.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "museum"
+      ],
+      "shopping": 600.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0145",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 3,
+      "people": 1,
+      "budget": 10000.0,
+      "hours": 7.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "museum"
+      ],
+      "shopping": 600.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0146",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 3,
+      "people": 1,
+      "budget": 10000.0,
+      "hours": 5.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "heritage"
+      ],
+      "shopping": 300.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0147",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 2,
+      "people": 1,
+      "budget": 10000.0,
+      "hours": 7.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "heritage",
+        "museum"
+      ],
+      "shopping": 300.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0148",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 3,
+      "people": 1,
+      "budget": 3500.0,
+      "hours": 3.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "heritage",
+        "museum"
+      ],
+      "shopping": 0.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0149",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 3,
+      "people": 1,
+      "budget": 7000.0,
+      "hours": 7.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "museum",
+        "heritage",
+        "nature"
+      ],
+      "shopping": 600.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0150",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 3,
+      "people": 1,
+      "budget": 7000.0,
+      "hours": 7.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "heritage"
+      ],
+      "shopping": 300.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0151",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 2,
+      "people": 1,
+      "budget": 3500.0,
+      "hours": 5.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "heritage"
+      ],
+      "shopping": 600.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0152",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 3,
+      "people": 1,
+      "budget": 10000.0,
+      "hours": 7.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "culture",
+        "museum",
+        "heritage"
+      ],
+      "shopping": 300.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0153",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 2,
+      "people": 1,
+      "budget": 3500.0,
+      "hours": 3.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "museum",
+        "nature",
+        "heritage"
+      ],
+      "shopping": 0.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0154",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 3,
+      "people": 1,
+      "budget": 3500.0,
+      "hours": 3.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "nature",
+        "culture"
+      ],
+      "shopping": 300.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0155",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 3,
+      "people": 1,
+      "budget": 3500.0,
+      "hours": 3.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "nature",
+        "museum",
+        "heritage"
+      ],
+      "shopping": 0.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0156",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 3,
+      "people": 1,
+      "budget": 3500.0,
+      "hours": 7.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "heritage"
+      ],
+      "shopping": 0.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0157",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 2,
+      "people": 1,
+      "budget": 5000.0,
+      "hours": 5.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "museum",
+        "nature"
+      ],
+      "shopping": 300.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0158",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 2,
+      "people": 1,
+      "budget": 3500.0,
+      "hours": 5.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "culture",
+        "heritage"
+      ],
+      "shopping": 0.0,
+      "extras": 100,
+      "nights": -1
+    }
+  },
+  {
+    "scenario_id": "train-0159",
+    "split": "train",
+    "request": {
+      "destination": "Chennai",
+      "start_date": "2026-10-09",
+      "days": 2,
+      "people": 1,
+      "budget": 10000.0,
+      "hours": 5.0,
+      "food": 300,
+      "hotel": 800,
+      "intercity": 400,
+      "transport": "public",
+      "interests": [
+        "heritage"
+      ],
+      "shopping": 600.0,
+      "extras": 100,
+      "nights": -1
+    }
+  }
+]

@@ -1,0 +1,17 @@
+PROJECT FIGURES — generated from saved data, not newly retrained results
+
+1. Original PPO learning curves. Episode rewards and their 50-episode moving mean are shown alongside validation reward; validation selects episode 900. Source: outputs/training.csv.
+
+2. CSV-based PPO learning curves. Training uses imported attraction costs/durations with simulated geography. Validation selects episode 700. Source: outputs/india_experiment/training.csv. Single CPU run.
+
+3. Policy comparison on two separate test environments. Panel (a) uses 60 original Chennai requests; panel (b) uses 33 CSV-based held-out city simulations. Compare methods within each panel. Reward scales across panels are not directly comparable. No multi-seed confidence intervals were measured.
+
+4. Nonempty estimated-feasible plan rate and mean scheduled visits. The original evaluation uses 60 requests and the CSV evaluation 33 city cases. These are simulator measures, not accuracy or actual budget guarantees.
+
+5. Dataset composition. Panel (a) shows 149/32/33 city labels in the CSV experiment splits. Panel (b) shows the ten states/UTs with the largest workbook mapping counts. Workbook directory counts are not training sample counts or counts of unique physical attractions.
+
+6. Paired test-city outcomes: new PPO has higher reward in 1 case, equal reward in 30 and lower reward in 2. The adjacent table reports all nonzero differences. Equal reward does not imply identical routes. Single-seed simulated-geography evidence; not a significance test.
+
+Suggested paper placement: Figures 1–2 in Training Behaviour; 3–4 in Results; 5 in Dataset Description; 6 as optional detailed error analysis or appendix. Use full-width figures where necessary for readable labels.
+
+PNG: 300 dpi for Word. PDF and SVG: vector alternatives. Keep captions outside the figure in the paper. No accuracy, precision, recall, ROC or confusion matrix is generated because the project lacks ground-truth classification labels. No loss curves are generated because the saved logs do not record loss.
