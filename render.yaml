@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: fieldtrip-planner
+    runtime: docker
+    plan: free
+    branch: main
+    region: singapore
+    autoDeployTrigger: "off"
+    healthCheckPath: /api/status
+    envVars:
+      - key: FIELDTRIP_PUBLIC_DEMO
+        value: "1"

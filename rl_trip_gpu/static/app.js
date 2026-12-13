@@ -143,10 +143,6 @@ form.onsubmit = async event => {
       data.intercity_mode = 'car';
     }
     delete data.own_car;
-    if (fields.get('budget_limit')) {
-      data.budget = Number(fields.get('budget_limit'));
-      data.budget_mode = 'target';
-    }
     data.excluded_ids = window.tripExcludedIds?.() ?? [];
     data.selected_attractions = fields.getAll('selected_attraction');
     if (gps) Object.assign(data, gps);

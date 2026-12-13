@@ -27,9 +27,13 @@ from feedback import FeedbackStore
 from datasets import load_split,create_datasets
 from train import factory
 app=Flask(__name__);app.config['MAX_CONTENT_LENGTH']=32768
+app.config['PUBLIC_DEMO']=os.getenv('FIELDTRIP_PUBLIC_DEMO')=='1'
 store=FeedbackStore('user_data');MEM={};JOB={'running':False,'message':'Ready'};LOCK=threading.RLock()
 
 def policy(user):
+    if app.config['PUBLIC_DEMO']:
+        base=PROJECT_DIR / 'models/ppo_best.pt'
+        return PPO.load(base, inference_only=True) if base.exists() else None
     private=Path('models')/(store.path(user).stem+'.pt');base=Path('models/ppo_best.pt')
     return PPO.load(private if private.exists() else base) if private.exists() or base.exists() else None
 
@@ -93,7 +97,7 @@ def plan_with_budget(loc, places, req, profile, matrix, agent, budget_mode, samp
     return result
 
 @app.get('/')
-def home():return render_template('index.html')
+def home():return render_template('index.html',public_demo=app.config['PUBLIC_DEMO'])
 @app.get('/api/attractions/search')
 def attraction_search():
     match=excel_search(request.args.get('q',''))
@@ -136,7 +140,8 @@ def status():return jsonify(device=str(DEVICE),checkpoint=Path('models/ppo_best.
 def plan():
     data=request.get_json() or {}
     try:
-        user=str(data.get('user','demo')).strip()[:80]
+        public_demo=app.config['PUBLIC_DEMO']
+        user='demo' if public_demo else str(data.get('user','demo')).strip()[:80]
         if not user:raise ValueError('Enter a profile nickname.')
         people=int(data.get('people',1));days=int(data.get('days',2))
         if not 1<=people<=20 or not 1<=days<=14:raise ValueError('Check travellers and days.')
@@ -221,9 +226,10 @@ def plan():
         ps=list(candidates_by_pin.values())[:MAX_PLACES]
         ps.sort(key=lambda p:p['id'])  # Same order as TripEnv and its matrix indices.
         matrix=travel_matrix(loc,ps,req.transport)
-        profile=store.read(user);agent=policy(user)
+        profile={'profile':None,'calibration':1.} if public_demo else store.read(user)
+        agent=policy(user)
         make=lambda:TripEnv(loc,ps,req,profile['profile'],profile['calibration'],matrix)
-        p=plan_with_budget(loc,ps,req,profile,matrix,agent,budget_mode,bool(data.get('sampled')))
+        p=plan_with_budget(loc,ps,req,profile,matrix,agent,budget_mode,not public_demo and bool(data.get('sampled')))
         p['destination_source']=('Geoapify / OpenStreetMap' if os.getenv('GEOAPIFY_API_KEY') else 'Live OpenStreetMap') if live else 'Offline illustrative data'
         if curated:
             p['destination_source']='User India CSV; live geocoded locations; undated prices' if dataset_used else 'Curated major attractions; approximate coordinates'
@@ -241,14 +247,16 @@ def plan():
         p['warnings']+=['Shopping, taxes and other expenses use your input; zero means nothing is allocated.','Sightseeing hours exclude intercity transit; reduce first/last-day availability yourself for travel.']
         p['map_base']={k:loc[k] for k in ('lat','lon','name')}
         p['daily_schedule']=build_day_schedule(p,make())
-        token=uuid.uuid4().hex;pid=store.save_plan(user,p) if data.get('save') else None
+        token=uuid.uuid4().hex;pid=store.save_plan(user,p) if not public_demo and data.get('save') else None
+        if public_demo:p.pop('trajectory',None)
         with LOCK:
-            if len(MEM)>300:MEM.pop(next(iter(MEM)))
+            if len(MEM)>=(64 if public_demo else 300):MEM.pop(next(iter(MEM)))
             MEM[token]={'user':user,'plan':p,'pid':pid,'location':loc,'places':ps,'request':req,'matrix':matrix}
         public={k:v for k,v in p.items() if k!='trajectory'};return jsonify(token=token,plan=public,saved=bool(pid))
     except Exception as exc:return jsonify(error=str(exc) if isinstance(exc,ValueError) else 'Provider/model unavailable. Try offline mode or verify API access.'),400
 @app.post('/api/feedback')
 def feedback():
+    if app.config['PUBLIC_DEMO']:return jsonify(error='Feedback is available in the local version.'),403
     d=request.get_json() or {};entry=MEM.get(d.get('token'))
     if not entry or not entry['pid']:return jsonify(error='Build a plan with local saving enabled first.'),400
     try:
@@ -268,6 +276,7 @@ def feedback():
     except Exception as exc:return jsonify(error=str(exc) if isinstance(exc,ValueError) else 'Feedback update failed.'),400
 @app.post('/api/explain')
 def explanation():
+    if app.config['PUBLIC_DEMO']:return jsonify(error='AI explanations are available in the local version.'),403
     entry=MEM.get((request.get_json() or {}).get('token'))
     if not entry:return jsonify(error='Build a plan first.'),400
     if not os.getenv('OPENAI_API_KEY'):return jsonify(error='OPENAI_API_KEY is not configured.'),400
@@ -295,6 +304,7 @@ def download_dataset(name):
     return send_from_directory(Path('datasets').resolve(),name,as_attachment=True)
 @app.post('/api/train')
 def start_training():
+    if app.config['PUBLIC_DEMO']:return jsonify(error='Training is available in the local version.'),403
     if JOB['running']:return jsonify(error='Training already running.'),409
     from train import train,test
     try:episodes=int((request.get_json() or {}).get('episodes',1000))

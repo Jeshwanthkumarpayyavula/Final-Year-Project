@@ -204,19 +204,8 @@
     $('after-trip').hidden = false;
     $('after-trip').focus();
   };
-  for (const button of planner.querySelectorAll('[data-budget]')) {
-    button.onclick = () => {
-      planner.elements.budget_limit.value = button.dataset.budget;
-      planner.elements.budget_limit.dispatchEvent(new Event('input', {bubbles: true}));
-    };
-  }
-  planner.elements.budget_limit.addEventListener('input', () => {
-    for (const button of planner.querySelectorAll('[data-budget]'))
-      button.setAttribute('aria-pressed', String(button.dataset.budget === planner.elements.budget_limit.value));
-  });
   $('reset-form').onclick = () => {
     planner.reset();
-    planner.elements.budget_limit.dispatchEvent(new Event('input', {bubbles:true}));
     planner.elements.origin.dispatchEvent(new Event('input', {bubbles:true}));
     destination.dispatchEvent(new Event('input', {bubbles:true}));
     $('formerror').textContent = '';

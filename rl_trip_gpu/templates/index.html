@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap">
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
-  <link rel="stylesheet" href="{{ url_for('static',filename='style.css',v='atlas-3') }}">
+  <link rel="stylesheet" href="{{ url_for('static',filename='style.css',v='atlas-4') }}">
 </head>
 <body>
 <header class="topbar">
@@ -36,16 +36,6 @@
       <div class="pair">
         <label>Days<input name="days" type="number" value="2" min="1" max="14" required></label>
         <label>Travellers<input name="people" type="number" value="2" min="1" max="20" required></label>
-      </div>
-      <div class="budget-controls">
-        <label><span>Group budget target <span class="hint">(optional)</span></span>
-          <span class="money-input"><span aria-hidden="true">₹</span><input name="budget_limit" type="number" min="1" step="0.01" placeholder="Estimate for me"></span></label>
-        <div class="presets" aria-label="Budget presets">
-          <button type="button" class="secondary small" data-budget="5000">₹5k</button>
-          <button type="button" class="secondary small" data-budget="8000">₹8k</button>
-          <button type="button" class="secondary small" data-budget="12000">₹12k</button>
-          <button type="button" class="secondary small" data-budget="20000">₹20k</button>
-        </div>
       </div>
       <fieldset class="interests"><legend>What interests you?</legend>
         <div class="checks">
@@ -81,10 +71,10 @@
           <label>Sightseeing hours / day<input name="hours" type="number" value="7" min="1" max="12" step="0.5" required></label>
           <label>Attraction data<select name="destination_mode"><option value="auto">Automatic</option><option value="live">Live lookup</option><option value="offline">Offline only</option></select></label>
         </div>
-        <label>Profile nickname<input name="user" value="my-profile" required maxlength="80"></label>
+        <label{% if public_demo %} hidden{% endif %}>Profile nickname<input name="user" value="my-profile" required maxlength="80"></label>
         <div class="checks vertical">
           <label><input type="checkbox" name="hotel_discovery">Look up nearby hotels</label>
-          <label><input type="checkbox" name="save" checked>Save locally for trip feedback</label>
+          <label{% if public_demo %} hidden{% endif %}><input type="checkbox" name="save"{% if public_demo %} disabled{% else %} checked{% endif %}>Save locally for trip feedback</label>
         </div>
         <button type="button" id="gps" class="secondary small">Use my location</button><p id="gpsstatus" class="hint"></p>
       </details>
@@ -98,7 +88,7 @@
       <section id="map-panel" class="card atlas">
         <div class="atlas-header">
           <div><h2 id="map-heading">Explore India</h2><p id="map-hint">Select a marker to try a destination.</p></div>
-          <div id="map-days" class="presets" aria-label="Show stops by day"></div>
+          <div id="map-days" class="actions" aria-label="Show stops by day"></div>
         </div>
         <div id="trip-map" aria-label="Interactive map of destinations and trip stops"></div>
         <p id="map-status" class="hint" role="status" hidden></p>
@@ -112,7 +102,6 @@
           <div><small>Scheduled stops</small><strong id="places"></strong></div>
         </div>
         <p id="feasible" class="hint"></p>
-        <div id="budget-match" class="budget-match" aria-live="polite" hidden></div>
         <section id="weather-panel" class="weather-panel" aria-labelledby="weather-title">
           <h3 id="weather-title">Weather for your dates</h3>
           <div id="weather-content" aria-live="polite"></div>
@@ -126,10 +115,10 @@
         <h3 class="itinerary-heading">Day-by-day itinerary</h3><div id="destination-photo"></div><div id="visits"></div>
         <details><summary>Planning assumptions</summary><ul id="warnings"></ul></details>
         <div class="actions"><button id="download" class="secondary small" type="button">Download JSON</button>
-          <button id="explain" class="secondary small" type="button">Explain this itinerary</button></div>
+          <button id="explain" class="secondary small" type="button"{% if public_demo %} hidden{% endif %}>Explain this itinerary</button></div>
         <p id="ai" class="hint" aria-live="polite"></p>
         <section id="completion" class="completion" hidden>
-          <div><h3>Finished travelling?</h3><p>Mark this trip complete to split shared expenses and leave feedback.</p></div>
+          <div><h3>Finished travelling?</h3><p>Mark this trip complete to split shared expenses{% if not public_demo %} and leave feedback{% endif %}.</p></div>
           <button id="complete-trip" class="primary" type="button">Mark trip complete</button>
         </section>
         <section id="after-trip" class="after-trip" hidden tabindex="-1">
@@ -164,11 +153,11 @@
   <footer><span>Fieldtrip</span><p>Travel costs and route times are estimates. Confirm tickets, access, and accommodation before booking.</p><a href="https://www.openstreetmap.org/copyright">Map data</a></footer>
 </main>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-<script src="{{ url_for('static',filename='app.js',v='atlas-3') }}"></script>
+<script src="{{ url_for('static',filename='app.js',v='atlas-4') }}"></script>
 <script src="{{ url_for('static',filename='splitter.js',v='atlas-2') }}"></script>
 <script src="{{ url_for('static',filename='curated.js',v='atlas-2') }}"></script>
 <script src="{{ url_for('static',filename='destination-search.js',v='atlas-2') }}"></script>
-<script src="{{ url_for('static',filename='trip-details.js',v='atlas-3') }}"></script>
-<script src="{{ url_for('static',filename='atlas.js',v='atlas-2') }}"></script>
+<script src="{{ url_for('static',filename='trip-details.js',v='atlas-4') }}"></script>
+<script src="{{ url_for('static',filename='atlas.js',v='atlas-4') }}"></script>
 </body>
 </html>

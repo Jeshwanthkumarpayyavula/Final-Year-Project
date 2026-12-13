@@ -1,0 +1,14 @@
+**
+!rl_trip_gpu/
+!rl_trip_gpu/*.py
+!rl_trip_gpu/requirements-web.txt
+!rl_trip_gpu/datasets/
+!rl_trip_gpu/datasets/*.json
+!rl_trip_gpu/datasets/*.csv
+rl_trip_gpu/datasets/reported_trip_example.json
+!rl_trip_gpu/models/
+!rl_trip_gpu/models/ppo_best.pt
+!rl_trip_gpu/static/
+!rl_trip_gpu/static/**
+!rl_trip_gpu/templates/
+!rl_trip_gpu/templates/**

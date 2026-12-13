@@ -9,9 +9,9 @@ class Net(nn.Module):
     def forward(self,x):return self.layers(x)
 class PPO:
     kind='PPO'
-    def __init__(self,seed=42):
+    def __init__(self,seed=42,*,inference_only=False):
         torch.manual_seed(seed);self.actor=Net(ACTIONS).to(DEVICE);self.critic=Net(1).to(DEVICE)
-        self.opt=torch.optim.Adam(list(self.actor.parameters())+list(self.critic.parameters()),lr=3e-4)
+        self.opt=None if inference_only else torch.optim.Adam(list(self.actor.parameters())+list(self.critic.parameters()),lr=3e-4)
     def tensor(self,x):return torch.as_tensor(np.asarray(x),dtype=torch.float32,device=DEVICE)
     def distribution(self,x,mask):
         logits=self.actor(x);m=torch.as_tensor(mask,dtype=torch.bool,device=DEVICE)
@@ -40,5 +40,5 @@ class PPO:
     def fingerprint(self):return hashlib.sha256(b''.join(t.detach().cpu().numpy().tobytes() for t in self.actor.parameters())).hexdigest()[:16]
     def save(self,path):torch.save({'actor':self.actor.state_dict(),'critic':self.critic.state_dict()},path)
     @classmethod
-    def load(cls,path):
-        obj=cls();d=torch.load(path,map_location=DEVICE,weights_only=True);obj.actor.load_state_dict(d['actor']);obj.critic.load_state_dict(d['critic']);return obj
+    def load(cls,path,*,inference_only=False):
+        obj=cls(inference_only=inference_only);d=torch.load(path,map_location=DEVICE,weights_only=True);obj.actor.load_state_dict(d['actor']);obj.critic.load_state_dict(d['critic']);return obj

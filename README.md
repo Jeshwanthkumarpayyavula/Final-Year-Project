@@ -2,6 +2,14 @@
 
 # RL-Trip Planner
 
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https%3A%2F%2Fgithub.com%2FJeshwanthkumarpayyavula%2FFinal-Year-Project)
+
+## Public demo hosting
+
+The button deploys the Flask app as a free Docker web service on Render. Review the service before deploying and keep the instance plan set to Free. Render supplies the public HTTPS address once the build succeeds. The free instance sleeps after 15 minutes without requests, so the next visit may take longer.
+
+The demo includes the trained checkpoint, curated attractions, automatic trip estimates, itinerary maps, and browser-based expense splitting. It does not save profiles or accept training, feedback, or paid AI explanation requests. The **Try a sample trip** button works without a provider account. Live places are subject to map-provider availability and usage limits. If you add your own Geoapify key for live discovery, set `GEOAPIFY_API_KEY` in the Render dashboard as a secret. Keep local `.env` and trip records out of Git.
+
 ### An Adaptive Personalized Trip Planning Framework Using Reinforcement Learning and Generative AI
 
 ## Project Overview
@@ -38,7 +46,7 @@ User Input → Data Preprocessing → Reinforcement Learning Optimization → Ge
 <img width="617" height="375" alt="image" src="https://github.com/user-attachments/assets/b4efba25-e9bd-4c58-a189-1163aa1f6cd8" />
 
 
-The Fieldtrip home page provides a form for entering the starting location, destination, travel date, number of days, and traveller count. Users can also enter an optional group budget target. In this example, the form shows a five-day trip from Chennai to New Delhi for two travellers with a target of ₹40,000. The map beside the form displays the generated sightseeing route. 
+The Fieldtrip home page provides a form for entering the starting location, destination, travel date, number of days, and traveller count. The screenshot shows a five-day trip from Chennai to New Delhi for two travellers. The current app estimates the trip cost automatically and no longer asks for a group budget target. The map beside the form displays the generated sightseeing route.
 
 
 <img width="380" height="777" alt="image" src="https://github.com/user-attachments/assets/0959075f-8fc4-4fd7-9e9e-2437c9f73a78" />
@@ -49,18 +57,18 @@ The attraction selection panel lets users choose places they want the planner to
 
 <img width="250" height="317" alt="image" src="https://github.com/user-attachments/assets/bb735dad-f14c-451f-b220-b4f93f0f901c" />
 
-The All days map shows the scheduled sightseeing stops across New Delhi. Coloured markers distinguish the daily routes, and the numbers indicate the order of visits within each route. The dashed lines show approximate connections between stops, helping users understand how the itinerary is distributed across the city. 
+The All days map shows the scheduled sightseeing stops across New Delhi. Coloured markers distinguish the daily routes, and the numbers indicate the order of visits within each route. The dashed lines show approximate connections between stops, helping users understand how the itinerary is distributed across the city.
 
 <img width="815" height="473" alt="image" src="https://github.com/user-attachments/assets/af111401-17ec-43cd-8c8c-621cc55279ef" />
 
 
-The cost breakdown groups the estimate into return travel, accommodation, meals, admission and local transport, shopping, taxes and extras, and contingency. Return travel is the largest cost in this example, estimated at approximately ₹28,093 for the group. The budget tracker also lets the user enter an extra expense and see how it changes the revised total and budget match. The extra expense is ₹0 in this screenshot, so the revised estimate remains ₹51,035.44. 
+The cost breakdown groups the estimate into return travel, accommodation, meals, admission and local transport, shopping, taxes and extras, and contingency. Return travel is the largest cost in this example, estimated at approximately ₹28,093 for the group. The budget tracker also lets the user enter an extra expense and see how it changes the revised total. The extra expense is ₹0 in this screenshot, so the revised estimate remains ₹51,035.44.
 
 
 <img width="811" height="787" alt="image" src="https://github.com/user-attachments/assets/252e1c24-da74-4fd4-8dbf-58f6e27fb788" />
 
 
-The day-by-day itinerary displays a credited photograph of India Gate above the schedule. The first day’s table shows the planned times for travel and sightseeing, including visits to the Parliament Museum, Rashtrapati Bhavan, and Gurudwara Bangla Sahib. Each scheduled attraction provides a Google Maps link and a Skip and replan option. The screen also indicates that unavailable ticket prices are excluded from the cost estimate. 
+The day-by-day itinerary displays a credited photograph of India Gate above the schedule. The first day’s table shows the planned times for travel and sightseeing, including visits to the Parliament Museum, Rashtrapati Bhavan, and Gurudwara Bangla Sahib. Each scheduled attraction provides a Google Maps link and a Skip and replan option. The screen also indicates that unavailable ticket prices are excluded from the cost estimate.
 
 
 <img width="856" height="677" alt="image" src="https://github.com/user-attachments/assets/67a2a6d4-4768-403e-b7fa-c27c310b975a" />
@@ -75,7 +83,7 @@ The expense splitter uses the amounts actually paid by each traveller. In this e
 
 ## ARTICLE PUBLISHED/REFERENCES:
 [1] D. Gavalas, C. Konstantopoulos, K. Mastakas, and G. Pantziou, “Mobile recommender systems in tourism,” Journal of Network and Computer Applications, vol. 39, pp. 319–333, 2014.
- 
+
 [2] V. Mnih et al., “Human-level control through deep reinforcement learning,” Nature, vol. 518, pp. 529–533, 2015.
 
 [3] J. Schulman, F. Wolski, P. Dhariwal, A. Radford, and O. Klimov, “Proximal policy optimization algorithms,” arXiv preprint arXiv:1707.06347, 2017.

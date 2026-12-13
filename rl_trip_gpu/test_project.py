@@ -10,6 +10,27 @@ from budget import estimate_return_travel
 from unittest.mock import patch
 
 class Checks(unittest.TestCase):
+    def test_public_demo_builds_trip_without_persisting_profiles(self):
+        import server
+        client = server.app.test_client()
+        with patch.dict(server.app.config, PUBLIC_DEMO=True), patch.object(server.store, 'read') as read, patch.object(server.store, 'save_plan') as save:
+            home = client.get('/').get_data(as_text=True)
+            self.assertNotIn('budget_limit', home)
+            self.assertIn('name="save" disabled', home)
+            result = client.post('/api/plan', json={
+                'origin': 'Chennai', 'destination': 'Mysuru', 'destination_mode': 'offline',
+                'days': 2, 'people': 2, 'budget_mode': 'estimate',
+                'save': True, 'sampled': True,
+            })
+            self.assertEqual(result.status_code, 200, result.json)
+            self.assertFalse(result.json['saved'])
+            self.assertGreater(result.json['plan']['estimated_total'], 0)
+            self.assertTrue(result.json['plan']['visits'])
+            self.assertIn('id="splitter"', home)
+            for path in ('/api/train', '/api/feedback', '/api/explain'):
+                self.assertEqual(client.post(path, json={}).status_code, 403)
+            read.assert_not_called()
+            save.assert_not_called()
     def test_group_accounting(self):
         loc,ps=demo('Mysuru');r=Request(destination='Mysuru',days=3,people=2,budget=30000,hotel=2200,nights=2,food=400,intercity=1200,shopping=1500,extras=700)
         p=run_plan(TripEnv(loc,ps,r));b=p['breakdown']

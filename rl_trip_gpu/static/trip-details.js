@@ -10,7 +10,7 @@
     if ($('build').disabled) return;
     const sample = {
       origin: 'Chennai', destination: 'Mysuru', days: 2, people: 2, hours: 7,
-      budget_limit: 12000, intercity_mode: 'train', local_mode: 'public',
+      intercity_mode: 'train', local_mode: 'public',
       fuel_total: '', hotel: 1500, rooms: 1, nights: 1,
       food: 500, shopping: 500, extras: 300, destination_mode: 'offline'
     };
@@ -78,59 +78,24 @@
     const extraCost = extra.validity.valid ? Number(extra.value || 0) : 0;
     const base = Number(latest.estimated_total);
     const revised = Math.round((base + extraCost) * 100) / 100;
-    const target = latest.budget_target ?? (latest.budget_mode === 'limit' ? latest.budget : 0);
-    const gap = Math.round((revised - target) * 100) / 100;
-    const match = revised > 0 ? Math.min(100, 100 * target / revised) : 100;
-    return {extraCost, base, revised, target, gap, match};
+    return {extraCost, base, revised};
   }
   const rupees = value => dayMoney.format(value);
-  const formatMatch = value => new Intl.NumberFormat('en-IN', {maximumFractionDigits: 1}).format(value) + '%';
 
-  function budgetLines() {
-    const {extraCost, base, revised, target, gap, match} = budgetAmounts();
-    const lines = [
-      'Original estimate: ' + rupees(base),
-      'Extra expense: ' + rupees(extraCost),
-      'Revised estimate: ' + rupees(revised)
+  function budgetRows() {
+    const {extraCost, base, revised} = budgetAmounts();
+    return [
+      ['Original estimate', rupees(base)],
+      ['Extra expense', rupees(extraCost)],
+      ['Revised estimate', rupees(revised)]
     ];
-    if (target > 0) {
-      lines.push('Budget target: ' + rupees(target),
-        (gap > 0 ? 'Over budget: ' : 'Remaining: ') + rupees(Math.abs(gap)),
-        'Budget match: ' + formatMatch(match));
-    } else {
-      lines.push('Add a group budget target to see how much of the estimate it covers.');
-    }
-    return lines;
   }
   function updateBudget() {
-    const {target, revised, gap, match, extraCost} = budgetAmounts();
-    const summary = $('budget-match');
-    summary.replaceChildren();
-    summary.hidden = !(target > 0);
-    if (target > 0) {
-      summary.classList.toggle('over-budget', gap > 0);
-      const headline = node('div', '', 'budget-match-heading');
-      headline.append(node('strong', formatMatch(match) + ' budget match'),
-        node('span', gap > 0 ? rupees(gap) + ' over target' : 'Within target'));
-      const bar = node('meter', '');
-      bar.min = 0;
-      bar.max = 100;
-      bar.value = match;
-      bar.setAttribute('aria-label', 'Share of trip estimate covered by the group budget');
-      summary.append(headline, bar, node('p', rupees(target) + ' target · ' + rupees(revised)
-        + (extraCost > 0 ? ' revised estimate' : ' estimated group cost')));
-    }
     const metrics = $('budget-status');
     metrics.replaceChildren();
-    for (const line of budgetLines()) {
-      const separator = line.indexOf(': ');
-      if (separator < 0) {
-        metrics.append(node('div', line, 'budget-note'));
-        continue;
-      }
-      const label = line.slice(0, separator);
-      const card = node('div', '', label === 'Over budget' ? 'over-budget' : '');
-      card.append(node('dt', label), node('dd', line.slice(separator + 2)));
+    for (const [label, value] of budgetRows()) {
+      const card = node('div', '');
+      card.append(node('dt', label), node('dd', value));
       metrics.append(card);
     }
   }
@@ -312,7 +277,7 @@
     const lines = [
       latest.origin + ' → ' + latest.destination,
       latest.request.days + ' days · ' + latest.request.people + ' travellers',
-      '', 'BUDGET', ...budgetLines(),
+      '', 'BUDGET', ...budgetRows().map(([label, value]) => label + ': ' + value),
       ...Object.entries(latest.breakdown).map(([name, cost]) =>
         name.replaceAll('_', ' ') + ': INR ' + Number(cost).toFixed(2)),
       '', 'ITINERARY'
