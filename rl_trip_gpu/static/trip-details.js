@@ -201,7 +201,21 @@
       card.append(heading);
 
       if (!day.schedule.length) {
-        card.append(node('p', day.free_day_reason ?? 'Free time. No attractions are scheduled for this day.', 'day-free'));
+        const options = node('div', '', 'day-notes');
+        options.append(node('strong', 'Flexible day ideas'));
+        const list = node('ul', '');
+        for (const idea of day.flexible_ideas ?? []) {
+          const item = node('li', '');
+          const link = node('a', idea.label);
+          link.href = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(idea.search);
+          link.target = '_blank';
+          link.rel = 'noopener';
+          item.append(link);
+          list.append(item);
+        }
+        options.append(list, node('p', day.free_day_reason ?? 'Choose an activity that suits your schedule.', 'hint'));
+        options.append(node('p', 'Optional activities and any extra costs are outside the estimate.', 'hint'));
+        card.append(options);
       } else {
         const table = node('table', '', 'day-table');
         table.setAttribute('aria-label', label + ' schedule');
@@ -222,6 +236,7 @@
           if (visit) {
             description.append(node('strong', activity.label));
             if (visit.venue_kind) description.append(node('small', visit.venue_kind));
+            if (visit.planner_added) description.append(node('small', 'Added by the planner'));
             window.addTripStopDetails(description, visit, plan);
           } else {
             description.textContent = activity.label;
@@ -285,7 +300,8 @@
     const byId = new Map(latest.visits.map(visit => [visit.id, visit]));
     for (const day of planDays(latest)) {
       lines.push('', 'Day ' + day.day + (day.date ? ' · ' + day.date : ''));
-      if (!day.schedule.length) lines.push('No scheduled visits');
+      for (const idea of day.flexible_ideas ?? []) lines.push('Optional activity: ' + idea.label);
+      if (day.flexible_ideas?.length) lines.push('Optional activities and any extra costs are outside the estimate.');
       for (const item of day.schedule) {
         lines.push(time(item.start) + '–' + time(item.end) + ' ' + item.label);
         const visit = byId.get(item.visit_id);

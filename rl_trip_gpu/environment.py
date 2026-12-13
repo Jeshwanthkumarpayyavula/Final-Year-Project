@@ -144,7 +144,8 @@ def run_plan(env,policy=None,method='greedy',stochastic=False):
         else:
             def score(j):
                 p=env.places[j];_,_,cost,_=env.estimate(j);travel=env.minutes[env.current,j+1]
-                return 2*env.profile[CATEGORIES.index(p['category'])]-.35*cost/env.req.budget-.25*travel/(env.req.hours*60)
+                utility = 2*env.profile[CATEGORIES.index(p['category'])]-.35*cost/env.req.budget-.25*travel/(env.req.hours*60)
+                return bool(p.get('user_selected')), utility
             a=int(max(valid,key=score))
         obs,_,_=env.step(a)
         if policy is not None:
@@ -167,6 +168,9 @@ def hybrid_plan(make_env,agent=None,stochastic=False):
     learned=run_plan(make_env(),agent,stochastic=stochastic)
     if stochastic:
         learned['selected_by']='Sampled PPO for feedback learning';return learned
-    best=learned if learned['reward']>=baseline['reward'] else baseline
-    best['selected_by']='PPO' if best is learned else 'Greedy fallback: higher estimated utility'
+    def score(plan):
+        return sum(bool(p.get('user_selected')) for p in plan['visits']), plan['reward']
+
+    best=learned if score(learned)>=score(baseline) else baseline
+    best['selected_by']='PPO' if best is learned else 'Greedy fallback: selected stops or estimated utility'
     return best

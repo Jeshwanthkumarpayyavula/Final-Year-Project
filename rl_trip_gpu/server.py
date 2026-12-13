@@ -158,7 +158,9 @@ def plan():
         if match['kind']=='state':raise ValueError('Choose a destination within '+match['name']+' from the search results.')
         if data.get('selected_attractions'):
             if match['kind']!='destination':raise ValueError('Choose an exact destination before selecting attractions.')
-            loc,ps,excel_missing=excel_resolve(match,data['selected_attractions']);curated=(loc,ps);excel_used=True
+            loc,ps,excel_missing=excel_resolve(match,data['selected_attractions'],allow_live=mode!='offline')
+            ps=[dict(place,user_selected=True) for place in ps]
+            curated=(loc,ps);excel_used=True
         else:curated=candidates(dest,data.get('attraction_area'))
         leisure=leisure_catalog(dest) if data.get('include_leisure') and not excel_used else None
         dataset_used=False
@@ -223,28 +225,68 @@ def plan():
         excluded=data.get('excluded_ids',[])
         if not isinstance(excluded,list) or len(excluded)>100 or any(not isinstance(x,str) for x in excluded):
             raise ValueError('Invalid skipped stops.')
+        if excel_used and budget_mode!='limit':
+            selected_names={place_name_key(place['name']) for place in ps}
+            selected_count=sum(place['id'] not in excluded for place in ps)
+            desired_count=min(MAX_PLACES, days if days<=2 else 2*days)
+            if selected_count < desired_count:
+                nearby=candidates(match['name'])
+                try:
+                    _, demo_places=demo(match['name'])
+                except ValueError:
+                    demo_places=[]
+                additions=[*(nearby[1] if nearby else []), *demo_places]
+                if data.get('include_leisure'):
+                    venues=leisure_catalog(match['name'])
+                    if venues:
+                        additions.extend(venues[1])
+                local_options={place_name_key(place['name']) for place in additions
+                               if place['id'] not in excluded and is_scheduled_place(place['name'],dest)}
+                if mode!='offline' and selected_count+len(local_options-selected_names)<desired_count:
+                    try:
+                        additions.extend(attractions(loc['lat'],loc['lon']))
+                    except (requests.RequestException, ValueError):
+                        pass  # The selected route and flexible activities still work.
+                ps=[*ps, *(dict(place,planner_added=True) for place in additions
+                           if place_name_key(place['name']) not in selected_names)]
         candidates_by_pin={}
-        for place in sorted(ps,key=lambda p:(not bool(p.get('venue_kind')),p['id'])):
+        seen_names=set()
+        for place in sorted(ps,key=lambda p:(not bool(p.get('user_selected')),not bool(p.get('venue_kind')),p['id'])):
             if place['id'] in excluded or not is_scheduled_place(place['name'],dest):
                 continue
             if str(place.get('price_status','')).startswith('Planning allowance'):
                 place=dict(place,fee=0,admission_known=False)
             pin=(round(place['lat'],5),round(place['lon'],5))
-            candidates_by_pin.setdefault(pin,place)
+            name=place_name_key(place['name'])
+            if pin not in candidates_by_pin and name not in seen_names:
+                candidates_by_pin[pin]=place
+                seen_names.add(name)
         ps=list(candidates_by_pin.values())[:MAX_PLACES]
         ps.sort(key=lambda p:p['id'])  # Same order as TripEnv and its matrix indices.
         matrix=travel_matrix(loc,ps,req.transport)
         profile={'profile':None,'calibration':1.} if public_demo else store.read(user)
         agent=policy(user)
+        sampled=not public_demo and bool(data.get('sampled'))
+        p=plan_with_budget(loc,ps,req,profile,matrix,agent,budget_mode,sampled)
+        chosen=[place for place in ps if place.get('user_selected')]
+        scheduled_chosen=sum(bool(visit.get('user_selected')) for visit in p['visits'])
+        if not sampled and scheduled_chosen < len(chosen) < len(ps):
+            chosen_matrix=travel_matrix(loc,chosen,req.transport)
+            chosen_plan=plan_with_budget(loc,chosen,req,profile,chosen_matrix,agent,budget_mode)
+            if len(chosen_plan['visits'])>scheduled_chosen:
+                ps,matrix,p=chosen,chosen_matrix,chosen_plan
         make=lambda:TripEnv(loc,ps,req,profile['profile'],profile['calibration'],matrix)
-        p=plan_with_budget(loc,ps,req,profile,matrix,agent,budget_mode,not public_demo and bool(data.get('sampled')))
         p['destination_source']=('Geoapify / OpenStreetMap' if os.getenv('GEOAPIFY_API_KEY') else 'Live OpenStreetMap') if live else 'Offline illustrative data'
         if curated:
             p['destination_source']='User India CSV; live geocoded locations; undated prices' if dataset_used else 'Curated major attractions; approximate coordinates'
             p['warnings'].append('Optional activities and parking may cost extra. Check official links for ticket and access details.')
         if excel_used:
-            p['destination_source']='India_Attractions.xlsx — selected attractions'
+            p['destination_source']='India_Attractions.xlsx — selected attractions and nearby suggestions'
             if excel_missing:p['warnings'].append('Skipped because the stop is generic, duplicated, or could not be matched to a nearby location: '+', '.join(excel_missing))
+            scheduled={visit['id'] for visit in p['visits']}
+            unscheduled=[place['name'] for place in ps if place.get('user_selected') and place['id'] not in scheduled]
+            if unscheduled:
+                p['warnings'].append('Selected stops that did not fit the route, time or budget: '+', '.join(unscheduled))
         p['candidate_count']=len(ps)
         if discovery_note:p['warnings'].append(discovery_note)
         p['origin']=origin['name'];p['travel_estimate']=travel;p['rooms']=rooms;p['nights']=nights

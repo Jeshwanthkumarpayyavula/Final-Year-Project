@@ -54,7 +54,7 @@ def search(query):
         return dict(kind='destination',name=location['name'],state=location['state'],
                     attractions=[v['name'] for v in venues])
     return {'kind':'none','suggestions':list(dict.fromkeys(r['query'] for r in DATA['search'] if query in norm(r['query'])))[:20]}
-def resolve(match,selected):
+def resolve(match,selected,*,allow_live=True):
     from api import geocode, geocode_attraction, place_name_key
     from curated import candidates
     from india_dataset import records
@@ -64,6 +64,8 @@ def resolve(match,selected):
     selected = list(dict.fromkeys(selected))
     known = candidates(match['name'])
     leisure = leisure_catalog(match['name'])
+    if not known and not leisure and not allow_live:
+        raise ValueError('Offline only has no attraction locations for this destination. Switch to Automatic or choose a curated destination.')
     loc = known[0] if known else leisure[0] if leisure else geocode(match['name']+', '+match['state']+', India')
     existing = {place_name_key(p['name']): p for p in known[1]} if known else {}
     if leisure:
@@ -88,6 +90,9 @@ def resolve(match,selected):
         key = place_name_key(name)
         place = existing.get(key)
         if not place:
+            if not allow_live:
+                missing.append(name)
+                continue
             try:
                 point = geocode_attraction(name, match['name'], match['state'], loc['lat'], loc['lon'])
             except Exception:

@@ -29,13 +29,22 @@ def build_day_schedule(plan, env):
     days = []
     local_weights = []
     visits = plan['visits']
+    flexible_options = [
+        ('Try a regional breakfast', 'regional breakfast'),
+        ('Browse a local craft market', 'handicraft markets'),
+        ('Look for a local cultural performance', 'cultural events'),
+        ('Find a regional cooking class', 'cooking classes'),
+        ('Explore a local art gallery', 'art galleries'),
+        ('Try a regional dessert', 'local dessert shops'),
+    ]
+    flexible_day = 0
     candidate_count = plan.get('candidate_count', len(env.places))
     if plan['initial_base_exceeds_budget']:
         free_day_reason = 'Base expenses already exceed the group budget.'
     elif not candidate_count:
         free_day_reason = 'No available attractions matched this destination or selection.'
     elif len(visits) == candidate_count:
-        free_day_reason = 'All available attractions are scheduled on other days. Choose more stops to fill this day.'
+        free_day_reason = 'Your scheduled attractions are spread across the other days.'
     elif plan.get('budget_mode') == 'estimate' or plan.get('budget_gap', 0) > 0:
         free_day_reason = 'No additional stop fit the route and sightseeing hours for this day.'
     else:
@@ -84,6 +93,12 @@ def build_day_schedule(plan, env):
                          schedule=rows, reminders=reminders, costs={}))
         if not stops:
             days[-1]['free_day_reason'] = free_day_reason
+            days[-1]['flexible_ideas'] = [
+                {'label': label, 'search': f'{query} in {plan["destination"]}'}
+                for label, query in (flexible_options[(flexible_day * 2 + index) % len(flexible_options)]
+                                     for index in range(2))
+            ]
+            flexible_day += 1
         local_weights.append(Decimal(str(local_cost)))
 
     costs = plan['breakdown']

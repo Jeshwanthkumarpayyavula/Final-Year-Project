@@ -733,5 +733,147 @@
         "source": "https://www.keralatourism.org/destination/"
       }
     ]
+  },
+  "Ahmedabad": {
+    "source": "https://www.incredibleindia.gov.in/en/gujarat/ahmedabad",
+    "base": {
+      "name": "Ahmedabad",
+      "lat": 23.0225,
+      "lon": 72.5714
+    },
+    "places": [
+      {
+        "name": "Sabarmati Ashram",
+        "area": "Ahmedabad",
+        "lat": 23.0608,
+        "lon": 72.5809,
+        "category": "heritage",
+        "duration": 90,
+        "fee": 0,
+        "admission_known": false,
+        "source": "https://ahmedabad.nic.in/places-of-interest/"
+      },
+      {
+        "name": "Sidi Saiyyed Mosque",
+        "area": "Ahmedabad",
+        "lat": 23.02708,
+        "lon": 72.58103,
+        "category": "culture",
+        "duration": 45,
+        "fee": 0,
+        "admission_known": false,
+        "source": "https://www.incredibleindia.gov.in/en/gujarat/ahmedabad"
+      },
+      {
+        "name": "Sabarmati Riverfront",
+        "area": "Ahmedabad",
+        "lat": 23.01922,
+        "lon": 72.57378,
+        "category": "nature",
+        "duration": 75,
+        "fee": 0,
+        "admission_known": false,
+        "source": "https://www.incredibleindia.gov.in/en/gujarat/ahmedabad"
+      },
+      {
+        "name": "Auto World Vintage Car Museum",
+        "area": "Ahmedabad",
+        "lat": 23.05731,
+        "lon": 72.68549,
+        "category": "museum",
+        "duration": 105,
+        "fee": 0,
+        "admission_known": false,
+        "source": "https://shop.museumsofindia.org/node/323"
+      },
+      {
+        "name": "Science City Ahmedabad",
+        "area": "Ahmedabad",
+        "lat": 23.0803,
+        "lon": 72.4941,
+        "category": "museum",
+        "duration": 150,
+        "fee": 0,
+        "admission_known": false,
+        "source": "https://www.incredibleindia.gov.in/en/gujarat/ahmedabad"
+      },
+      {
+        "name": "Adalaj Step Well",
+        "area": "Ahmedabad",
+        "lat": 23.1667,
+        "lon": 72.5801,
+        "category": "heritage",
+        "duration": 75,
+        "fee": 0,
+        "admission_known": false,
+        "source": "https://ahmedabad.nic.in/places-of-interest/"
+      },
+      {
+        "name": "Hutheesing Jain Temple",
+        "area": "Ahmedabad",
+        "lat": 23.0405,
+        "lon": 72.5891,
+        "category": "culture",
+        "duration": 60,
+        "fee": 0,
+        "admission_known": false,
+        "source": "https://heritage.ahmedabadcity.gov.in/details/63/heritage_site/en"
+      },
+      {
+        "name": "Bhadra Fort",
+        "area": "Ahmedabad",
+        "lat": 23.02426,
+        "lon": 72.5815,
+        "category": "heritage",
+        "duration": 60,
+        "fee": 0,
+        "admission_known": false,
+        "source": "https://www.incredibleindia.gov.in/en/gujarat/ahmedabad"
+      },
+      {
+        "name": "Kankaria Lake",
+        "area": "Ahmedabad",
+        "lat": 23.00624,
+        "lon": 72.6042,
+        "category": "nature",
+        "duration": 120,
+        "fee": 0,
+        "admission_known": false,
+        "source": "https://ahmedabad.nic.in/places-of-interest/"
+      },
+      {
+        "name": "Sarkhej Roza",
+        "area": "Ahmedabad",
+        "lat": 22.9914,
+        "lon": 72.5025,
+        "category": "heritage",
+        "duration": 75,
+        "fee": 0,
+        "admission_known": false,
+        "source": "https://ahmedabad.nic.in/places-of-interest/"
+      },
+      {
+        "name": "Manek Chowk",
+        "area": "Ahmedabad",
+        "lat": 23.024,
+        "lon": 72.5871,
+        "category": "culture",
+        "duration": 60,
+        "fee": 0,
+        "admission_known": false,
+        "source": "https://gujarattourism.com/central-zone/ahmedabad.html"
+      },
+      {
+        "name": "Jama Masjid",
+        "area": "Ahmedabad",
+        "lat": 23.0251,
+        "lon": 72.5865,
+        "category": "culture",
+        "duration": 45,
+        "fee": 0,
+        "admission_known": false,
+        "source": "https://heritage.ahmedabadcity.gov.in/morning-walk/"
+      }
+    ]
   }
 }

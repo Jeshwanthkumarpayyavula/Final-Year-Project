@@ -68,4 +68,41 @@ class WorkbookDirectoryChecks(unittest.TestCase):
             self.assertEqual(plan['candidate_count'],2)
             self.assertTrue(all(v['name'] in ['Doddabetta Peak','Government Botanical Garden'] for v in plan['visits']))
 
+    def test_ahmedabad_plans_five_days_with_or_without_selections(self):
+        import server
+
+        chosen = [
+            'Sabarmati Ashram', 'Sidi Saiyyed Mosque', 'Sabarmati Riverfront',
+            'Auto World Vintage Car Museum', 'Science City Ahmedabad',
+        ]
+        client = server.app.test_client()
+        for selected in ([], chosen):
+            with self.subTest(selected=selected):
+                response = client.post('/api/plan', json={
+                    'destination': 'Ahmedabad, Gujarat', 'origin': 'Chennai',
+                    'destination_mode': 'offline', 'days': 5, 'people': 2,
+                    'save': False, 'selected_attractions': selected,
+                })
+                self.assertEqual(response.status_code, 200, response.json)
+                plan = response.json['plan']
+                self.assertEqual({visit['day'] for visit in plan['visits']}, {1, 2, 3, 4, 5})
+                self.assertTrue(set(selected) <= {visit['name'] for visit in plan['visits']})
+                self.assertGreater(len(plan['visits']), len(selected))
+                if selected:
+                    self.assertTrue(any(visit.get('planner_added') for visit in plan['visits']))
+                self.assertAlmostEqual(sum(day['estimated_total'] for day in plan['daily_schedule']), plan['estimated_total'], places=2)
+
+    def test_day_without_feasible_stop_has_optional_ideas(self):
+        import server
+
+        response = server.app.test_client().post('/api/plan', json={
+            'destination': 'Ahmedabad', 'origin': 'Chennai',
+            'destination_mode': 'offline', 'days': 3, 'hours': 1, 'save': False,
+        })
+        self.assertEqual(response.status_code, 200, response.json)
+        first_day = response.json['plan']['daily_schedule'][0]
+        self.assertFalse(first_day['schedule'])
+        self.assertTrue(first_day['flexible_ideas'])
+        self.assertTrue(all('Ahmedabad' in idea['search'] for idea in first_day['flexible_ideas']))
+
 if __name__=='__main__':unittest.main()
