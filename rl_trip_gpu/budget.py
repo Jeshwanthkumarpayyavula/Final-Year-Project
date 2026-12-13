@@ -1,14 +1,22 @@
 """Origin-aware round-trip estimates and explicit group expense inputs."""
 from api import geocode,distance
 from demo_data import demo
+from curated import candidates, key_for
+from leisure import leisure_catalog
 
 def resolve_origin(name,lat=None,lon=None):
     if lat is not None and lon is not None:
         lat,lon=float(lat),float(lon)
         if not -90<=lat<=90 or not -180<=lon<=180:raise ValueError('Invalid GPS coordinates.')
         return {'name':'Current GPS location','lat':lat,'lon':lon}
-    try:loc,_=demo(name);return loc
-    except ValueError:return geocode(name)
+    try:
+        location, _ = demo(name.split(',')[0])
+        return location
+    except ValueError:
+        known = leisure_catalog(name)
+        if not known and key_for(name) not in (None, 'Kerala'):
+            known = candidates(name)
+        return known[0] if known else geocode(name)
 
 def estimate_return_travel(origin,destination,mode,people,quote=0):
     km=distance(origin,destination)

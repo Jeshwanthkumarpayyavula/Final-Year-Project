@@ -20,7 +20,12 @@ async function api(path, data) {
   const response = await fetch(path, data === undefined ? {} : {
     method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify(data)
   });
-  const result = await response.json();
+  let result;
+  try {
+    result = await response.json();
+  } catch {
+    throw Error('The planner could not read the server response. Try again in a moment.');
+  }
   if (!response.ok) throw Error(result.error || 'Request failed.');
   return result;
 }

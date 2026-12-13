@@ -1,5 +1,6 @@
 """Run this file only: python server.py. Other .py files are imported modules."""
 import os,json,uuid,threading,math
+import requests
 from dataclasses import replace
 from pathlib import Path
 from datetime import date,timedelta
@@ -43,7 +44,8 @@ def safe_float(value,default=0):
     return x
 
 def live_error(exc):
-    import requests
+    if isinstance(exc, (requests.exceptions.JSONDecodeError, json.JSONDecodeError)):
+        return 'The live map provider sent an invalid response. Retry shortly or choose Offline only for a supported destination.'
     if isinstance(exc, requests.exceptions.SSLError):return 'Live lookup: TLS certificate verification failed. Check your network or proxy certificate configuration.'
     if isinstance(exc, requests.exceptions.Timeout):return 'Live lookup timed out. Retry later or use the offline demo.'
     if isinstance(exc, requests.exceptions.HTTPError):
@@ -161,7 +163,13 @@ def plan():
         leisure=leisure_catalog(dest) if data.get('include_leisure') and not excel_used else None
         dataset_used=False
         if not curated and mode!='offline':
-            curated=dataset_discover(dest);dataset_used=curated is not None
+            try:
+                curated=dataset_discover(dest)
+            except (requests.RequestException, json.JSONDecodeError):
+                if mode=='live':
+                    raise
+                # Automatic mode can still use the built-in list or live place search.
+            dataset_used=curated is not None
         if key_for(dest)=='Kerala':raise ValueError('Kerala is a state. Choose Munnar, Alappuzha, Wayanad, Fort Kochi, Thekkady, Varkala, Kumarakom, Kovalam, Vagamon, Athirappilly, Bekal, Ponmudi or Thiruvananthapuram from the curated guide.')
         discovery_note=None
         if curated:
@@ -253,6 +261,8 @@ def plan():
             if len(MEM)>=(64 if public_demo else 300):MEM.pop(next(iter(MEM)))
             MEM[token]={'user':user,'plan':p,'pid':pid,'location':loc,'places':ps,'request':req,'matrix':matrix}
         public={k:v for k,v in p.items() if k!='trajectory'};return jsonify(token=token,plan=public,saved=bool(pid))
+    except (requests.RequestException, json.JSONDecodeError) as exc:
+        return jsonify(error=live_error(exc)),400
     except Exception as exc:return jsonify(error=str(exc) if isinstance(exc,ValueError) else 'Provider/model unavailable. Try offline mode or verify API access.'),400
 @app.post('/api/feedback')
 def feedback():

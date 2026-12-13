@@ -10,6 +10,23 @@ from budget import estimate_return_travel
 from unittest.mock import patch
 
 class Checks(unittest.TestCase):
+    def test_malformed_map_response_uses_offline_sights_in_automatic_mode(self):
+        import server
+        import requests
+
+        provider_error = requests.exceptions.JSONDecodeError('Expecting value', '\n<error>', 1)
+        client = server.app.test_client()
+        with patch.object(server, 'dataset_discover', side_effect=provider_error):
+            result = client.post('/api/plan', json={
+                'origin': 'Chennai, Tamil Nadu', 'destination': 'Mysuru',
+                'destination_mode': 'auto', 'days': 2, 'save': False,
+            })
+            self.assertEqual(result.status_code, 200, result.json)
+            self.assertTrue(result.json['plan']['visits'])
+            live = client.post('/api/plan', json={'destination': 'Mysuru', 'destination_mode': 'live'})
+            self.assertEqual(live.status_code, 400, live.json)
+            self.assertIn('live map provider sent an invalid response', live.json['error'])
+
     def test_public_demo_builds_trip_without_persisting_profiles(self):
         import server
         client = server.app.test_client()
