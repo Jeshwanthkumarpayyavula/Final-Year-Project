@@ -2,6 +2,10 @@
 
 # RL-Trip Planner
 
+**[Open the live Fieldtrip demo](https://fieldtrip-planner.onrender.com/)**
+
+Select **Try a sample trip** to generate an itinerary without signing in. The first visit may take a moment if the free service is waking up.
+
 [![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https%3A%2F%2Fgithub.com%2FJeshwanthkumarpayyavula%2FFinal-Year-Project)
 
 ## Public demo hosting
