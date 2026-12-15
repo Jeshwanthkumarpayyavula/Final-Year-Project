@@ -6,11 +6,8 @@
 
 Select **Try a sample trip** to generate an itinerary without signing in. The first visit may take a moment if the free service is waking up.
 
-[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https%3A%2F%2Fgithub.com%2FJeshwanthkumarpayyavula%2FFinal-Year-Project)
 
 ## Public demo hosting
-
-The button deploys the Flask app as a free Docker web service on Render. Review the service before deploying and keep the instance plan set to Free. Render supplies the public HTTPS address once the build succeeds. The free instance sleeps after 15 minutes without requests, so the next visit may take longer.
 
 The demo includes the trained checkpoint, curated attractions, automatic trip estimates, itinerary maps, and browser-based expense splitting. It does not save profiles or accept training, feedback, or paid AI explanation requests. The **Try a sample trip** button works without a provider account. Live places are subject to map-provider availability and usage limits. If you add your own Geoapify key for live discovery, set `GEOAPIFY_API_KEY` in the Render dashboard as a secret. Keep local `.env` and trip records out of Git.
 
