@@ -2,7 +2,7 @@
 
 # RL-Trip Planner
 
-**[Open the live Fieldtrip demo](https://fieldtrip-planner.onrender.com/)**
+**[Open the live Fieldtrip app](https://fieldtrip-planner.onrender.com/)**
 
 Select **Try a sample trip** to generate an itinerary without signing in. The first visit may take a moment if the free service is waking up.
 
