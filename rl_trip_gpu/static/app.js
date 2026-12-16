@@ -31,11 +31,7 @@ async function api(path, data) {
 }
 
 function googleMapsUrl(place, destination) {
-  const {lat, lon} = place;
-  const coordinatesValid = Number.isFinite(lat) && Math.abs(lat) <= 90
-    && Number.isFinite(lon) && Math.abs(lon) <= 180;
-  const query = coordinatesValid && place.map_pin !== false ? lat + ',' + lon
-    : [place.name, destination].filter(Boolean).join(', ');
+  const query = [...new Set([place.name, destination].filter(Boolean))].join(', ');
   return query ? 'https://www.google.com/maps/search/?'
     + new URLSearchParams({api: '1', query}) : '';
 }

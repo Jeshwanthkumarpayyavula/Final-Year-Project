@@ -91,7 +91,7 @@
         const popup = node('div', '', 'map-popup');
         popup.append(node('strong', visit.name), node('p', 'Day ' + day + ' · ' + time(visit.arrival)));
         const link = node('a', 'Open in Google Maps');
-        link.href = googleMapsUrl({...visit, map_pin: visit.map_pin === true}, visit.area || activePlan.destination);
+        link.href = googleMapsUrl(visit, visit.area || activePlan.destination);
         link.target = '_blank';
         link.rel = 'noopener';
         popup.append(link);

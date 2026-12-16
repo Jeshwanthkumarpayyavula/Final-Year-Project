@@ -157,7 +157,7 @@ def run_plan(env,policy=None,method='greedy',stochastic=False):
     return result
 
 
-def hybrid_plan(make_env,agent=None,stochastic=False):
+def hybrid_plan(make_env,agent=None,stochastic=False,*,prefer_coverage=False):
     """Use the learned policy only when it beats the constrained greedy objective.
     This quality gate checks estimated utility, not real satisfaction.
     A sampled PPO plan must be used directly for on-policy feedback learning.
@@ -169,7 +169,9 @@ def hybrid_plan(make_env,agent=None,stochastic=False):
     if stochastic:
         learned['selected_by']='Sampled PPO for feedback learning';return learned
     def score(plan):
-        return sum(bool(p.get('user_selected')) for p in plan['visits']), plan['reward']
+        visits = plan['visits']
+        coverage = min(len(visits), 3 * plan['request']['days']) if prefer_coverage else 0
+        return sum(bool(p.get('user_selected')) for p in visits), coverage, plan['reward']
 
     best=learned if score(learned)>=score(baseline) else baseline
     best['selected_by']='PPO' if best is learned else 'Greedy fallback: selected stops or estimated utility'

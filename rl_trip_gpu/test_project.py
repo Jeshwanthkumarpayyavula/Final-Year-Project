@@ -10,6 +10,21 @@ from budget import estimate_return_travel
 from unittest.mock import patch
 
 class Checks(unittest.TestCase):
+    def test_automatic_guwahati_fills_each_day_without_live_lookup(self):
+        import server
+
+        with patch.object(server, 'attractions', side_effect=AssertionError('Unexpected live lookup')) as lookup:
+            result = server.app.test_client().post('/api/plan', json={
+                'origin': 'Chennai', 'destination': 'Guwahati, Assam',
+                'days': 4, 'people': 2, 'save': False, 'selected_attractions': [],
+            })
+        lookup.assert_not_called()
+        self.assertEqual(result.status_code, 200, result.json)
+        visits = result.json['plan']['visits']
+        self.assertTrue(all(sum(v['day'] == day for v in visits) >= 2 for day in range(1, 5)))
+        self.assertEqual(len(visits), len({v['id'] for v in visits}))
+        self.assertIn('Kamakhya Temple', {v['name'] for v in visits})
+
     def test_malformed_map_response_uses_offline_sights_in_automatic_mode(self):
         import server
         import requests

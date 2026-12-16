@@ -59,7 +59,8 @@ def live_error(exc):
 def plan_with_budget(loc, places, req, profile, matrix, agent, budget_mode, sampled=False):
     def route(request):
         make=lambda:TripEnv(loc,places,request,profile['profile'],profile['calibration'],matrix)
-        return spread_visits(make,hybrid_plan(make,agent,stochastic=sampled))
+        automatic = budget_mode == 'estimate' and not any(place.get('user_selected') for place in places)
+        return spread_visits(make,hybrid_plan(make,agent,stochastic=sampled,prefer_coverage=automatic),balance=automatic)
 
     if budget_mode == 'limit':
         return {**route(req), 'budget_mode': 'limit'}
@@ -175,7 +176,13 @@ def plan():
         if key_for(dest)=='Kerala':raise ValueError('Kerala is a state. Choose Munnar, Alappuzha, Wayanad, Fort Kochi, Thekkady, Varkala, Kumarakom, Kovalam, Vagamon, Athirappilly, Bekal, Ponmudi or Thiruvananthapuram from the curated guide.')
         discovery_note=None
         if curated:
-            loc,ps=curated;live=False
+            loc,ps=curated;ps=list(ps);live=False
+            if dataset_used:
+                try:
+                    _, built_in=demo(dest.split(',')[0])
+                    ps.extend(built_in)
+                except ValueError:
+                    pass
         elif mode=='auto':
             try:loc,ps=demo(dest);live=False
             except ValueError:
@@ -196,7 +203,8 @@ def plan():
                 if len(expanded)>len(ps):ps=expanded;live=True
                 else:discovery_note='Live discovery did not return more candidates than the offline demo.'
             except Exception:discovery_note='Live expansion unavailable; using the small offline attraction list. Retry with Live lookup for more candidates.'
-        if curated and not excel_used and mode!='offline' and (mode=='live' or len(ps)<min(MAX_PLACES,2*days)):
+        candidate_goal=min(MAX_PLACES,(3 if dataset_used else 2)*days)
+        if curated and not excel_used and mode!='offline' and (mode=='live' or len(ps)<candidate_goal):
             try:
                 extra=attractions(loc['lat'],loc['lon'])
                 known={' '.join(x['name'].casefold().split()) for x in ps}
@@ -251,7 +259,13 @@ def plan():
                            if place_name_key(place['name']) not in selected_names)]
         candidates_by_pin={}
         seen_names=set()
-        for place in sorted(ps,key=lambda p:(not bool(p.get('user_selected')),not bool(p.get('venue_kind')),p['id'])):
+        directory_order={place_name_key(name): index for index,name in reversed(list(enumerate(match.get('attractions',[]))))}
+        def candidate_order(place):
+            name=place_name_key(place['name'])
+            return (not bool(place.get('user_selected')), not bool(place.get('venue_kind')),
+                    place['id'].startswith('supplement:'), directory_order.get(name, len(directory_order)+100),
+                    place['category'] not in req.interests, place['id'])
+        for place in sorted(ps,key=candidate_order):
             if place['id'] in excluded or not is_scheduled_place(place['name'],dest):
                 continue
             if str(place.get('price_status','')).startswith('Planning allowance'):

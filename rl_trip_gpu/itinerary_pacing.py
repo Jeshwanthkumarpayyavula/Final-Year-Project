@@ -2,12 +2,12 @@
 from environment import END_DAY
 
 
-def spread_visits(make_env, plan):
+def spread_visits(make_env, plan, *, balance=False):
     """Find the most feasible days for the selected stop order using daily route costs."""
     visits = plan['visits']
     occupied = len({visit['day'] for visit in visits})
     target = min(plan['request']['days'], len(visits))
-    if plan.get('stochastic') or occupied >= target:
+    if plan.get('stochastic') or not visits or (occupied >= target and not balance):
         return plan
 
     env = make_env()
@@ -28,8 +28,8 @@ def spread_visits(make_env, plan):
             env.spent += cost
             segments[start].append((end + 1, env.spent - env.initial + env.fare(env.current, 0)))
 
-    # A prefix table keeps the least expensive partition for each day count.
-    # Break equal-cost ties in favor of a more even number of stops each day.
+    # Estimates without a budget cap can prioritize an even number of visits.
+    # Capped plans need the cheapest feasible partition.
     previous = {0: (0.0, 0, ())}
     best = ()
     for day in range(1, target + 1):
@@ -39,9 +39,11 @@ def spread_visits(make_env, plan):
                 continue
             for end, daily in segments[start]:
                 candidate = (cost + daily, imbalance + (end - start) ** 2, (*ends, end))
-                if candidate[0] <= available + 1e-8 and (end not in current or candidate < current[end]):
+                incumbent = current.get(end)
+                better = incumbent is None or (candidate[:2][::-1] < incumbent[:2][::-1] if balance else candidate < incumbent)
+                if candidate[0] <= available + 1e-8 and better:
                     current[end] = candidate
-        if day > occupied and len(actions) in current:
+        if (day > occupied or (balance and day == occupied)) and len(actions) in current:
             best = current[len(actions)][2]
         previous = current
     if not best:

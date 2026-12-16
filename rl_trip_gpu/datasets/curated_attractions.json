@@ -875,5 +875,147 @@
         "source": "https://heritage.ahmedabadcity.gov.in/morning-walk/"
       }
     ]
+  },
+  "Guwahati": {
+    "source": "https://publications.assamtourism.gov.in/publications/files/Assam_tourist_guide_map.pdf",
+    "base": {
+      "name": "Guwahati",
+      "lat": 26.178,
+      "lon": 91.75
+    },
+    "places": [
+      {
+        "name": "Kamakhya Temple",
+        "area": "Guwahati",
+        "lat": 26.1664,
+        "lon": 91.7055,
+        "category": "culture",
+        "duration": 120,
+        "fee": 0,
+        "admission_known": false,
+        "source": "https://publications.assamtourism.gov.in/publications/files/Assam_tourist_guide_map.pdf"
+      },
+      {
+        "name": "Umananda Island",
+        "area": "Guwahati",
+        "lat": 26.1963,
+        "lon": 91.7457,
+        "category": "culture",
+        "duration": 120,
+        "fee": 0,
+        "admission_known": false,
+        "source": "https://publications.assamtourism.gov.in/publications/files/Assam_tourist_guide_map.pdf"
+      },
+      {
+        "name": "Assam State Museum",
+        "area": "Guwahati",
+        "lat": 26.1844,
+        "lon": 91.7505,
+        "category": "museum",
+        "duration": 90,
+        "fee": 0,
+        "admission_known": false,
+        "source": "https://publications.assamtourism.gov.in/publications/files/Assam_tourist_guide_map.pdf"
+      },
+      {
+        "name": "Guwahati Planetarium",
+        "area": "Guwahati",
+        "lat": 26.1917,
+        "lon": 91.7517,
+        "category": "museum",
+        "duration": 75,
+        "fee": 0,
+        "admission_known": false,
+        "source": "https://publications.assamtourism.gov.in/publications/files/Assam_tourist_guide_map.pdf"
+      },
+      {
+        "name": "Srimanta Sankaradeva Kalakshetra",
+        "area": "Guwahati",
+        "lat": 26.1373,
+        "lon": 91.8155,
+        "category": "heritage",
+        "duration": 120,
+        "fee": 0,
+        "admission_known": false,
+        "source": "https://publications.assamtourism.gov.in/publications/files/Assam_tourist_guide_map.pdf"
+      },
+      {
+        "name": "Assam State Zoo and Botanical Garden",
+        "area": "Guwahati",
+        "lat": 26.1585,
+        "lon": 91.7728,
+        "category": "nature",
+        "duration": 120,
+        "fee": 0,
+        "admission_known": false,
+        "source": "https://publications.assamtourism.gov.in/publications/files/Assam_tourist_guide_map.pdf"
+      },
+      {
+        "name": "Navagraha Temple",
+        "area": "Guwahati",
+        "lat": 26.1902,
+        "lon": 91.7646,
+        "category": "culture",
+        "duration": 60,
+        "fee": 0,
+        "admission_known": false,
+        "source": "https://publications.assamtourism.gov.in/publications/files/Assam_tourist_guide_map.pdf"
+      },
+      {
+        "name": "Sukreswar Temple",
+        "area": "Guwahati",
+        "lat": 26.1855,
+        "lon": 91.7411,
+        "category": "culture",
+        "duration": 60,
+        "fee": 0,
+        "admission_known": false,
+        "source": "https://publications.assamtourism.gov.in/publications/files/Assam_tourist_guide_map.pdf"
+      },
+      {
+        "name": "Basistha Ashram",
+        "area": "Guwahati",
+        "lat": 26.0974,
+        "lon": 91.7909,
+        "category": "culture",
+        "duration": 75,
+        "fee": 0,
+        "admission_known": false,
+        "source": "https://publications.assamtourism.gov.in/publications/files/Assam_tourist_guide_map.pdf"
+      },
+      {
+        "name": "Gandhi Mandap",
+        "area": "Guwahati",
+        "lat": 26.1724,
+        "lon": 91.7635,
+        "category": "heritage",
+        "duration": 60,
+        "fee": 0,
+        "admission_known": false,
+        "source": "https://publications.assamtourism.gov.in/publications/files/Assam_tourist_guide_map.pdf"
+      },
+      {
+        "name": "Deepor Beel Bird Sanctuary",
+        "area": "Guwahati",
+        "lat": 26.119,
+        "lon": 91.6576,
+        "category": "nature",
+        "duration": 90,
+        "fee": 0,
+        "admission_known": false,
+        "source": "https://publications.assamtourism.gov.in/publications/files/Assam_tourist_guide_map.pdf"
+      },
+      {
+        "name": "Regional Science Centre",
+        "area": "Guwahati",
+        "lat": 26.1198,
+        "lon": 91.8206,
+        "category": "museum",
+        "duration": 105,
+        "fee": 0,
+        "admission_known": false,
+        "source": "https://publications.assamtourism.gov.in/publications/files/Assam_tourist_guide_map.pdf"
+      }
+    ]
   }
 }

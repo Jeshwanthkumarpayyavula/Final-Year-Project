@@ -9,18 +9,18 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap">
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
-  <link rel="stylesheet" href="{{ url_for('static',filename='style.css',v='atlas-4') }}">
+  <link rel="stylesheet" href="{{ url_for('static',filename='style.css',v='atlas-6') }}">
 </head>
 <body>
 <header class="topbar">
-  <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">✳</span>fieldtrip<span class="brand-period">.</span></a>
+  <a class="brand" href="./">Fieldtrip</a>
   <nav aria-label="Main navigation"><a href="#trip">Plan a trip</a><a href="#map-panel">Explore map</a><a id="itinerary-nav" href="#plan" hidden>Itinerary</a></nav>
   <button id="sample-trip" type="button" class="secondary sample-button">Try a sample trip</button>
 </header>
 <main>
   <section class="intro">
-    <div><h1>Plan your <em>next trip.</em></h1>
-    <p>Find places to visit, see your group costs, and map out each day.</p></div>
+    <div><h1>Plan a trip</h1>
+    <p>Pick a destination to build a daily itinerary and estimate group costs.</p></div>
     <p id="sample-status" class="hint" role="status"></p>
   </section>
   <div class="workspace">
@@ -153,11 +153,11 @@
   <footer><span>Fieldtrip</span><p>Travel costs and route times are estimates. Confirm tickets, access, and accommodation before booking.</p><a href="https://www.openstreetmap.org/copyright">Map data</a></footer>
 </main>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-<script src="{{ url_for('static',filename='app.js',v='atlas-5') }}"></script>
+<script src="{{ url_for('static',filename='app.js',v='atlas-6') }}"></script>
 <script src="{{ url_for('static',filename='splitter.js',v='atlas-2') }}"></script>
 <script src="{{ url_for('static',filename='curated.js',v='atlas-2') }}"></script>
 <script src="{{ url_for('static',filename='destination-search.js',v='atlas-3') }}"></script>
-<script src="{{ url_for('static',filename='trip-details.js',v='atlas-5') }}"></script>
-<script src="{{ url_for('static',filename='atlas.js',v='atlas-4') }}"></script>
+<script src="{{ url_for('static',filename='trip-details.js',v='atlas-6') }}"></script>
+<script src="{{ url_for('static',filename='atlas.js',v='atlas-6') }}"></script>
 </body>
 </html>

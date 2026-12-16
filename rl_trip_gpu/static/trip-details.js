@@ -43,8 +43,7 @@
   $('reset-exclusions').onclick = () => { skipped.clear(); updateSkipped(); };
 
   function visitMapUrl(visit, plan) {
-    return googleMapsUrl({...visit, map_pin: visit.map_pin === true},
-      visit.area || plan.destination);
+    return googleMapsUrl(visit, visit.area || plan.destination);
   }
 
   window.addTripStopDetails = (row, visit, plan) => {
@@ -192,7 +191,10 @@
       const card = node('section', '', 'day-card');
       const heading = node('div', '', 'day-card-heading');
       const label = 'Day ' + day.day + (day.date ? ' · ' + formatDate.format(new Date(day.date)) : '');
-      heading.append(node('h4', label));
+      const title = node('h4', label);
+      const stopCount = day.schedule.filter(activity => activity.kind === 'visit').length;
+      title.append(node('small', stopCount ? stopCount + (stopCount === 1 ? ' stop' : ' stops') : 'Flexible day', 'day-stop-count'));
+      heading.append(title);
       if (day.estimated_total !== undefined) {
         const total = node('div', 'Estimated group cost', 'day-total');
         total.append(node('strong', dayMoney.format(day.estimated_total)));
